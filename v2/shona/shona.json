@@ -5033,7 +5033,7 @@
     {
         "index": "070",
         "number": 70,
-        "title": "Tinomira Senyi Murutongwa",
+        "title": "Tinomira Senyi Mukutongwa",
         "lyrics": [
             {
                 "type": "verse",
@@ -5078,7 +5078,7 @@
                 "index": 3,
                 "lines": [
                     "Ndizvo ngatirindire nemwenje",
-                    "Iri kupenye zvakanaka",
+                    "Iri kupenya zvakanaka",
                     "Kuti apo mukwambo auya",
                     "Tagadzirira kundopinda"
                 ]
@@ -5096,9 +5096,9 @@
                 "type": "verse",
                 "index": 4,
                 "lines": [
-                    "Mwoyo yedu irikunangisa",
+                    "Moyo yedu irikunangisa",
                     "Apo Jesu ari kudenga",
-                    "Tinombo mirira nekutiwa",
+                    "Tinombomirira nekutiwa",
                     "Dakara rwendo’ru rwapera"
                 ]
             },
@@ -5123,7 +5123,7 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "Tenzi handinagise pfuma dzepasi’po",
+                    "Tenzi handinangise pfuma dzepasi’po",
                     "Ndinochema kupinda mudanga kum’soro",
                     "Mutsamba reumambo hwenyu hwekudenga",
                     "Mundiudze M’ponesi, kuti ndakanyorwa"
@@ -5132,8 +5132,10 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Ndinoda kuziva kuti ndakanyorwa",
-                    "MuTsamba reUpenyu, Kuti ndakanyorwa"
+                    "Ndinoda kuziva,",
+                    "Kuti ndakanyorwa",
+                    "MuTsamba reUpenyu,",
+                    "Kuti ndakanyorwa"
                 ]
             },
             {
@@ -5143,15 +5145,16 @@
                     "Tenzi zvitadzo zvangu zvawanda sejecha",
                     "Asi ropa’ro renyu rinondiponesa",
                     "Zvechitsidzo’cho chenyu chanyorwa mutsamba;",
-                    "Zvitema zvakatsvuka,",
-                    "Ndinozvichenura"
+                    "Zvitema zvakatsvuka, Ndinozvichenura"
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Ndinoda kuziva kuti ndakanyorwa",
-                    "MuTsamba reUpenyu, Kuti ndakanyorwa"
+                    "Ndinoda kuziva,",
+                    "Kuti ndakanyorwa",
+                    "MuTsamba reUpenyu,",
+                    "Kuti ndakanyorwa"
                 ]
             },
             {
@@ -5161,14 +5164,16 @@
                     "Musha wakanakisa, Dzimba dzekupenya",
                     "Nevanhu vane mbiri, Nenguvo dzachena",
                     "Hakuna zvakaipa, izvo zvinopinda",
-                    "Ngerosi dzinorinda, Here ndakanyorwa"
+                    "Ngirozi dzinorinda, Here ndakanyorwa"
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Ndinoda kuziva kuti ndakanyorwa",
-                    "MuTsamba reUpenyu, Kuti ndakanyorwa"
+                    "Ndinoda kuziva,",
+                    "Kuti ndakanyorwa",
+                    "MuTsamba reUpenyu,",
+                    "Kuti ndakanyorwa"
                 ]
             }
         ],
@@ -5257,8 +5262,10 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Apo Mambo apinda, Kuzotitonga",
-                    "Tichamira senyi apo, Mambo apinda"
+                    "Apo Mambo apinda,",
+                    "Kuzotitonga",
+                    "Tichamira senyi apo,",
+                    "Mambo apinda"
                 ]
             },
             {
@@ -5274,8 +5281,10 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Apo Mambo apinda, Kuzotitonga",
-                    "Tichamira senyi apo, Mambo apinda"
+                    "Apo Mambo apinda,",
+                    "Kuzotitonga",
+                    "Tichamira senyi apo,",
+                    "Mambo apinda"
                 ]
             },
             {
@@ -5284,15 +5293,17 @@
                 "lines": [
                     "Zvakaigwa zvichaoneswa",
                     "Apo tapinda pakutongwa",
-                    "Zvemumwoyo tinozviwana",
+                    "Zvemumoyo tinozivana",
                     "Mambo apinda"
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Apo Mambo apinda, Kuzotitonga",
-                    "Tichamira senyi apo, Mambo apinda"
+                    "Apo Mambo apinda,",
+                    "Kuzotitonga",
+                    "Tichamira senyi apo,",
+                    "Mambo apinda"
                 ]
             },
             {
@@ -5308,8 +5319,10 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Apo Mambo apinda, Kuzotitonga",
-                    "Tichamira senyi apo, Mambo apinda"
+                    "Apo Mambo apinda,",
+                    "Kuzotitonga",
+                    "Tichamira senyi apo,",
+                    "Mambo apinda"
                 ]
             },
             {
@@ -5318,15 +5331,17 @@
                 "lines": [
                     "Tenzi, tinokumbira mutsa",
                     "Kuti tese tinozomira",
-                    "Munzwimbo dzedu nekusatya",
+                    "Munzvimbo dzedu nekusatya",
                     "Mambo apinda"
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Apo Mambo apinda, Kuzotitonga",
-                    "Tichamira senyi apo, Mambo apinda"
+                    "Apo Mambo apinda,",
+                    "Kuzotitonga",
+                    "Tichamira senyi apo,",
+                    "Mambo apinda"
                 ]
             }
         ],
@@ -5362,7 +5377,7 @@
                 "lines": [
                     "Dyara mukujeka, dyara pane bvute",
                     "Usatye makore, m’basa raJesu",
-                    "Basa richapera, minda yichachekwa",
+                    "Basa richapera, minda ichachekwa",
                     "Tichafara nekuunza misumbu"
                 ]
             },
@@ -5379,7 +5394,7 @@
                 "type": "verse",
                 "index": 3,
                 "lines": [
-                    "Yenda nekuchema, dyara kuna Tenzi",
+                    "Enda nekuchema, dyara kuna Tenzi",
                     "Kana nekushaya kufadza kwedu",
                     "Kuti taripedza, achachingamidza",
                     "Tichafara nekuunza misumbu"
@@ -5415,15 +5430,17 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Pinzanyi, Pinzanyi, Dzese dzarasika pinzanyi",
-                    "Pinzanyi, Pinzanyi, Unza dzese kuna Jesu"
+                    "Pinzanyi, Pinzanyi,",
+                    "Dzese dzarasika pinzanyi",
+                    "Pinzanyi, Pinzanyi,",
+                    "Unza dzese kuna Jesu"
                 ]
             },
             {
                 "type": "verse",
                 "index": 2,
                 "lines": [
-                    "Ndiyani anobatsira",
+                    "Ndiani anobatsira",
                     "M’fudzi mukuru wemutsa?",
                     "Kuti aone dzaraswa",
                     "Nekudzipinza mudanga"
@@ -5432,8 +5449,10 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Pinzanyi, Pinzanyi, Dzese dzarasika pinzanyi",
-                    "Pinzanyi, Pinzanyi, Unza dzese kuna Jesu"
+                    "Pinzanyi, Pinzanyi,",
+                    "Dzese dzarasika pinzanyi",
+                    "Pinzanyi, Pinzanyi,",
+                    "Unza dzese kuna Jesu"
                 ]
             },
             {
@@ -5443,14 +5462,16 @@
                     "Inzwanyi dziri kuchema",
                     "Kugomo guru kugwenga",
                     "Tenzi anoti kunesu",
-                    "Endanyi kutswaka dzangu"
+                    "Endanyi kutsvaka dzangu"
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Pinzanyi, Pinzanyi, Dzese dzarasika pinzanyi",
-                    "Pinzanyi, Pinzanyi, Unza dzese kuna Jesu"
+                    "Pinzanyi, Pinzanyi,",
+                    "Dzese dzarasika pinzanyi",
+                    "Pinzanyi, Pinzanyi,",
+                    "Unza dzese kuna Jesu"
                 ]
             }
         ],
@@ -5474,8 +5495,10 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Ponesa vese’wo, Varikufa’yo",
-                    "Jesu ane mutsa, Kuponesa"
+                    "Ponesa vese’wo,",
+                    "Varikufa’yo",
+                    "Jesu ane mutsa,",
+                    "Kuponesa"
                 ]
             },
             {
@@ -5491,15 +5514,17 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Ponesa vese’wo, Varikufa’yo",
-                    "Jesu ane mutsa, Kuponesa"
+                    "Ponesa vese’wo,",
+                    "Varikufa’yo",
+                    "Jesu ane mutsa,",
+                    "Kuponesa"
                 ]
             },
             {
                 "type": "verse",
                 "index": 3,
                 "lines": [
-                    "Mukati mwe mwoyo yevanhu vese",
+                    "Mukati memoyo yevanhu vese",
                     "Zviri zvifungo’zvo zvakaigwa",
                     "Itanyi ngerudo, dirira tsitsi",
                     "Zvichamera kuva zvakanaka"
@@ -5508,8 +5533,10 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Ponesa vese’wo, Varikufa’yo",
-                    "Jesu ane mutsa, Kuponesa"
+                    "Ponesa vese’wo,",
+                    "Varikufa’yo",
+                    "Jesu ane mutsa,",
+                    "Kuponesa"
                 ]
             },
             {
@@ -5525,8 +5552,10 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Ponesa vese’wo, Varikufa’yo",
-                    "Jesu ane mutsa, Kuponesa"
+                    "Ponesa vese’wo,",
+                    "Varikufa’yo",
+                    "Jesu ane mutsa,",
+                    "Kuponesa"
                 ]
             }
         ],
@@ -5541,84 +5570,76 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "Ndinoda kutaura",
-                    "Soko rekudenga",
-                    "RaJesu, mbiri yake,",
-                    "RaJesu watida",
-                    "Ndinoda kutaura",
-                    "Soko ngereidi",
-                    "Rinondigutsa mwoyo,",
-                    "Ndiro rega basi"
+                    "Ndinoda kutaura, soko rekudenga",
+                    "RaJesu, mbiri yake, raJesu watida",
+                    "Ndinoda kutaura, soko ngereidi",
+                    "Rinondigutsa moyo, ndiro rega basi"
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Ndinoda kutaura soko rekuponesa",
-                    "Soko’ri rinokosha, rerudo rwaJesu"
+                    "Ndinoda kutaura,",
+                    "Soko rekuponesa",
+                    "Soko’ri rinokosha,",
+                    "Rerudo rwaJesu"
                 ]
             },
             {
                 "type": "verse",
                 "index": 2,
                 "lines": [
-                    "Ndinoda kutaura",
-                    "Soko roshamisa",
-                    "Rinopinda kufunga,",
-                    "Kwedu kwekurota",
-                    "Ndinoda kutaura,",
-                    "Rakandibatsira",
-                    "Saka ndauya hangu,",
-                    "Kukutaurira"
+                    "Ndinoda kutaura, soko roshamisa",
+                    "Rinopinda kufunga, kwedu kwekurota",
+                    "Ndinoda kutaura, rakandibatsira",
+                    "Saka ndauya hangu, kukutaurira"
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Ndinoda kutaura soko rekuponesa",
-                    "Soko’ri rinokosha, rerudo rwaJesu"
+                    "Ndinoda kutaura,",
+                    "Soko rekuponesa",
+                    "Soko’ri rinokosha,",
+                    "Rerudo rwaJesu"
                 ]
             },
             {
                 "type": "verse",
                 "index": 3,
                 "lines": [
-                    "Ndinoda kutaura",
-                    "Soko rinofadza",
-                    "Nekuritaurazve,",
-                    "Rinonakisisa",
-                    "Ndinoda kutaura,",
-                    "Ngekuti vamwe zve",
-                    "Havasati varinzwa",
-                    "Iro soko rake"
+                    "Ndinoda kutaura, soko rinofadza",
+                    "Nekuritaurazve, rinonakisisa",
+                    "Ndinoda kutaura, ngekuti vamwe zve",
+                    "Havasati varinzwa, iro soko rake"
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Ndinoda kutaura soko rekuponesa",
-                    "Soko’ri rinokosha, rerudo rwaJesu"
+                    "Ndinoda kutaura,",
+                    "Soko rekuponesa",
+                    "Soko’ri rinokosha,",
+                    "Rerudo rwaJesu"
                 ]
             },
             {
                 "type": "verse",
                 "index": 4,
                 "lines": [
-                    "Ndinoda kutaura",
-                    "Soko kune avo",
-                    "Vakarinzwa kare’ko",
-                    "Vachiri kudisa",
-                    "Apo tirikudenga,",
-                    "Ndichaimba rwiyo",
-                    "Rwe soko’ro rimwero,",
-                    "Randakadisa’wo"
+                    "Ndinoda kutaura, soko kune avo",
+                    "Vakarinzwa kare’ko, vachiri kudisa",
+                    "Apo tirikudenga, ndichaimba rwiyo",
+                    "Rwe soko’ro rimwero, randakadisa’wo"
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Ndinoda kutaura soko rekuponesa",
-                    "Soko’ri rinokosha, rerudo rwaJesu"
+                    "Ndinoda kutaura,",
+                    "Soko rekuponesa",
+                    "Soko’ri rinokosha,",
+                    "Rerudo rwaJesu"
                 ]
             }
         ],
@@ -5642,7 +5663,7 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Yendai kure... pamakomo’yo",
+                    "Endai kure... pamakomo’yo",
                     "Unzai vafambi... kumusha",
                     "Pinzai m’danga... raMuponesi",
                     "Jesu Nyenye... yabayiwa"
@@ -5661,7 +5682,7 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Yendai kure... pamakomo’yo",
+                    "Endai kure... pamakomo’yo",
                     "Unzai vafambi... kumusha",
                     "Pinzai m’danga... raMuponesi",
                     "Jesu Nyenye... yabayiwa"
@@ -5680,7 +5701,7 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Yendai kure... pamakomo’yo",
+                    "Endai kure... pamakomo’yo",
                     "Unzai vafambi... kumusha",
                     "Pinzai m’danga... raMuponesi",
                     "Jesu Nyenye... yabayiwa"
@@ -5698,7 +5719,7 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "Kure nepatyo’yo minda",
+                    "Kure nepedyo’yo minda",
                     "Yazara nemisumbu",
                     "Yaibva yese mubani",
                     "Nezve pachipukutu"
@@ -5707,8 +5728,10 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Tenzi we kupupura’ko, Mutinzwe tochemera",
-                    "Vatumire’vo vabati, Ichiripo zvenguva"
+                    "Tenzi we kupupura’ko,",
+                    "Mutinzwe tochemera",
+                    "Vatumire’vo vabati,",
+                    "Ichiripo zvenguva"
                 ]
             },
             {
@@ -5724,8 +5747,10 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Tenzi we kupupura’ko, Mutinzwe tochemera",
-                    "Vatumire’vo vabati, Ichiripo zvenguva"
+                    "Tenzi we kupupura’ko,",
+                    "Mutinzwe tochemera",
+                    "Vatumire’vo vabati,",
+                    "Ichiripo zvenguva"
                 ]
             },
             {
@@ -5733,7 +5758,7 @@
                 "index": 3,
                 "lines": [
                     "Imwi Mwari atumira",
-                    "Unganidze nge simba",
+                    "Unganidza nesimba",
                     "Ndizvo basa’ro rapera",
                     "Muchafara kumusha"
                 ]
@@ -5741,8 +5766,10 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Tenzi we kupupura’ko, Mutinzwe tochemera",
-                    "Vatumire’vo vabati, Ichiripo zvenguva"
+                    "Tenzi we kupupura’ko,",
+                    "Mutinzwe tochemera",
+                    "Vatumire’vo vabati,",
+                    "Ichiripo zvenguva"
                 ]
             }
         ],
@@ -5758,16 +5785,18 @@
                 "index": 1,
                 "lines": [
                     "Ngatibate basa varanda vaMwari,",
-                    "Ngatitewere nzira yaJesu tenzi,",
-                    "Ngeinzwi rake’ro tinosimbiswazve,",
+                    "Ngatitevere nzira yaJesu Tenzi,",
+                    "Neinzwi rake’ro tinosimbiswazve,",
                     "Ngatite nemasimba basa rake"
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Tichiri… kubata… Tichiri kubata,",
-                    "Ngatisi… mbirire… dakara tenzi auya"
+                    "Tichiri… kubata…",
+                    "Tichiri kubata,",
+                    "Ngatisi… mbirire…",
+                    "Dakara tenzi auya"
                 ]
             },
             {
@@ -5783,8 +5812,10 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Tichiri… kubata… Tichiri kubata,",
-                    "Ngatisi… mbirire… dakara tenzi auya"
+                    "Tichiri… kubata…",
+                    "Tichiri kubata,",
+                    "Ngatisi… mbirire…",
+                    "Dakara tenzi auya"
                 ]
             },
             {
@@ -5794,14 +5825,16 @@
                     "Ngatibate basa riripo revese,",
                     "Umambo hwedima hwuchazoputswa’di",
                     "Nezita raJehova rinozokudzwa,",
-                    "Kuti soko revangeri rinokura"
+                    "Kuti soko revhangeri rinokura"
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Tichiri… kubata… Tichiri kubata,",
-                    "Ngatisi… mbirire… dakara tenzi auya"
+                    "Tichiri… kubata…",
+                    "Tichiri kubata,",
+                    "Ngatisi… mbirire…",
+                    "Dakara tenzi auya"
                 ]
             },
             {
@@ -5817,8 +5850,10 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Tichiri… kubata… Tichiri kubata,",
-                    "Ngatisi… mbirire… dakara tenzi auya"
+                    "Tichiri… kubata…",
+                    "Tichiri kubata,",
+                    "Ngatisi… mbirire…",
+                    "Dakara tenzi auya"
                 ]
             }
         ],
@@ -5845,7 +5880,7 @@
                 "lines": [
                     "Usiku hunouya, bata basa renyu,",
                     "Iyo muchazorora, ngatibate’di,",
-                    "Zvino irirpo nguva, bata nemasimba,",
+                    "Zvino iripo nguva, bata nemasimba,",
                     "Usiku unouya, basa rapera"
                 ]
             },
@@ -5911,7 +5946,7 @@
                 "lines": [
                     "Ngatiimbe pamwe tese,",
                     "Kudza zita’ro raTenzi,",
-                    "Mbiri yaMambo’yo Mwar,",
+                    "Mbiri yaMambo’yo Mwari,",
                     "Kudza zita’ro raTenzi"
                 ]
             },
@@ -5947,9 +5982,9 @@
                 "type": "verse",
                 "index": 3,
                 "lines": [
-                    "Ngatibvume zvinyangadz ,",
+                    "Ngatibvume zvinyangadzo,",
                     "Kudza zita’ro raTenzi,",
-                    "Tachenurwa ngeroparo, ,",
+                    "Tachenurwa ngeroparo,",
                     "Kudza zita’ro raTenzi"
                 ]
             },
@@ -5984,11 +6019,10 @@
                 "type": "verse",
                 "index": 2,
                 "lines": [
-                    "Tiri wana wa Mambo, wa Mambo, wa,",
-                    "Mambo; Tiri wana waMambo, Toimba pa",
-                    "rwendo; Jesu Mutungamiri, Isu,",
-                    "hatichazotyi; Titerere kwa ari,",
-                    "Toimba pa rwendo"
+                    "Tiri vana vaMambo, vaMambo, vaMambo,",
+                    "Tiri vana vaMambo, toimba parwendo,",
+                    "Jesu Mutungamiri, isu hatichazotyi,",
+                    "Titerere kwa ari, toimba parwendo"
                 ]
             },
             {
@@ -5996,19 +6030,19 @@
                 "index": 3,
                 "lines": [
                     "Tinoenda kumusha, kumusha, kumusha,",
-                    "Tinoenda kumusha, Toimba pa rwendo,",
-                    "Tinoenda kumusha, Apo kusina dima,",
-                    "Jesu ari kupenya, Toimba pa rwendo"
+                    "Tinoenda kumusha, toimba parwendo,",
+                    "Tinoenda kumusha, apo kusina dima,",
+                    "Jesu ari kupenya, toimba parwendo"
                 ]
             },
             {
                 "type": "verse",
                 "index": 4,
                 "lines": [
-                    "Nge rufaro toenda, toenda, toenda,",
-                    "Ngerufaro toenda, Toimba pa rwendo,",
-                    "Hatiregi kuimba, Mwoyo iri kushinga, ,",
-                    "Dakara tinoswika, Toimba pa rwendo"
+                    "Ngerufaro toenda, toenda, toenda,",
+                    "Ngerufaro toenda, toimba parwendo,",
+                    "Hatiregi kuimba, moyo iri kushinga,",
+                    "Dakara tinosvika, toimba parwendo"
                 ]
             }
         ],
@@ -6023,30 +6057,30 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "Ndoimba simba raMwari wakwidza makomo,",
-                    "Waparadzira nyanza’yo, Wavaka kumsoro, ,",
-                    "Ungwaro hwaita zuva kutonga sikati,",
-                    "Mwedzi upenye usiku, Nedzese nyenyedzi"
+                    "Ndoimba simba raMwari, wakwidza makomo,",
+                    "Waparadzira nyanza’yo, wavaka kumsoro, ,",
+                    "Ungwaru hwaita zuva kutonga sikati,",
+                    "Mwedzi upenye usiku, nedzese nyenyedzi"
                 ]
             },
             {
                 "type": "verse",
                 "index": 2,
                 "lines": [
-                    "Ndoimba mutsa waTenzi wagadzira chidyo,",
+                    "Ndoimba mutsa waTenzi, wagadzira chidyo,",
                     "Wakasika zviro zvese, ngeinzwi rake’ro,",
                     "Tenzi zvishamiso zvenyu zvinoonekwa’yo,",
-                    "Ndinozviona kwese’ko, Zvimwe nekumsoro"
+                    "Ndinozviona kwese’ko, zvimwe nekum’soro"
                 ]
             },
             {
                 "type": "verse",
                 "index": 3,
                 "lines": [
-                    "Miti yese nemaruva zvinokudza Imwi,",
-                    "Makore nechampupuri zvatumirwa nemwi,",
-                    "Zvisikwa zvese ngezvenyu, Munozvichengeta, ,",
-                    "Zviro zvese pasi pano, Zvese munoziva"
+                    "Miti yese nemaruva, zvinokudza Imwi,",
+                    "Makore nechampupuri zvatumirwa neMwi,",
+                    "Zvisikwa zvese ndezvenyu, Munozvichengeta,",
+                    "Zviro zvese pasi pano, zvese Munoziva"
                 ]
             }
         ],
@@ -6074,7 +6108,7 @@
                     "Taura zvake simba nemutsa,",
                     "Kujeka kwake kuriko kwese,",
                     "Tonzwa kutinhira kudenga kwake,",
-                    "Zviripo pamsoro, nepamakore"
+                    "Zviripo pam’soro, nepamakore"
                 ]
             },
             {
@@ -6083,7 +6117,7 @@
                 "lines": [
                     "Munochengeta zviro’zvo zvese,",
                     "Munopa mweya, neupenyuzve,",
-                    "Zvipo zvenyu zviri pasi, kudenga, ,",
+                    "Zvipo zvenyu zviri pasi, kudenga,",
                     "Muzuva, mudima, m’dowa nem’mvura"
                 ]
             },
@@ -6093,7 +6127,7 @@
                 "lines": [
                     "Tirivaduku, nevemhukuta,",
                     "O, Baba wedu, tinosimbira ,",
-                    "Musiki wezvese, neMuchengeti, ,",
+                    "Musiki wezvese, neMuchengeti,",
                     "Mununuri wedu, nezveShamwari"
                 ]
             }
@@ -6118,8 +6152,10 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Baba tinouya, Tinoshaya;,",
-                    "Munotibatsira, Munotinzwa"
+                    "Baba tinouya,",
+                    "Tinoshaya;,",
+                    "Munotibatsira,",
+                    "Munotinzwa"
                 ]
             },
             {
@@ -6127,16 +6163,18 @@
                 "index": 2,
                 "lines": [
                     "Munotiponesa kune zvakaipa,",
-                    "Mumwoyo mutipe kuzorora,",
+                    "Mumoyo mutipe kuzorora,",
                     "Hatine masimba, Mutipe kushinga,",
-                    "Ruwoko rwesimba, Tinobata"
+                    "Ruwoko rwesimba, tinobata"
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Baba tinouya, Tinoshaya;,",
-                    "Munotibatsira, Munotinzwa"
+                    "Baba tinouya,",
+                    "Tinoshaya;,",
+                    "Munotibatsira,",
+                    "Munotinzwa"
                 ]
             },
             {
@@ -6146,14 +6184,16 @@
                     "Mutipe’vo mutsa, Wako tinozowa,",
                     "Kuti tinotiza muchitema,",
                     "Mutitungamirire dakara tisvike,",
-                    "Kumusha mutswene, Tinogara"
+                    "Kumusha mutsvene, tinogara"
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Baba tinouya, Tinoshaya;,",
-                    "Munotibatsira, Munotinzwa"
+                    "Baba tinouya,",
+                    "Tinoshaya;,",
+                    "Munotibatsira,",
+                    "Munotinzwa"
                 ]
             }
         ],
@@ -6170,15 +6210,16 @@
                 "lines": [
                     "Musandipfuure Tenzi,",
                     "Inzwai ndochema ,",
-                    "Apo mwadaidza vamwe,",
+                    "Apo madaidza vamwe,",
                     "Musandipfuure"
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Muponesi, Inzwai ndochema,",
-                    "Apo mwadaidza vamwe,",
+                    "Muponesi,",
+                    "Inzwai ndochema,",
+                    "Apo Madaidza vamwe,",
                     "Musandipfuure"
                 ]
             },
@@ -6186,17 +6227,18 @@
                 "type": "verse",
                 "index": 2,
                 "lines": [
-                    "Ndipenyi’wo wenyumutsa,",
+                    "Ndipenyi’wo wenyu mutsa,",
                     "Ndinokumbira,",
-                    "Ndirikumupfugamira ,",
+                    "Ndirikumupfugamira,",
                     "Nekudaira"
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Muponesi, Inzwai ndochema,",
-                    "Apo mwadaidza vamwe,",
+                    "Muponesi,",
+                    "Inzwai ndochema,",
+                    "Apo Madaidza vamwe,",
                     "Musandipfuure"
                 ]
             },
@@ -6205,16 +6247,17 @@
                 "index": 3,
                 "lines": [
                     "Ndinomusimbira Jesu,",
-                    "Ndinokutsvaka ,",
-                    "Rapanyi’wo mwoyo wangu,",
+                    "Ndinokutsvaka,",
+                    "Rapanyi’wo moyo wangu,",
                     "Kundiponesa"
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Muponesi, Inzwai ndochema,",
-                    "Apo mwadaidza vamwe,",
+                    "Muponesi,",
+                    "Inzwai ndochema,",
+                    "Apo Madaidza vamwe,",
                     "Musandipfuure"
                 ]
             },
@@ -6222,17 +6265,18 @@
                 "type": "verse",
                 "index": 4,
                 "lines": [
-                    "Muritsime rangu Tenzi ,",
+                    "Muritsime rangu Tenzi,",
                     "Zve neupenyu,",
-                    "Hakuchina Mubatsiri ,",
+                    "Hakuchina Mubatsiri,",
                     "Asi’mwi Jesu"
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Muponesi, Inzwai ndochema,",
-                    "Apo mwadaidza vamwe,",
+                    "Muponesi,",
+                    "Inzwai ndochema,",
+                    "Apo Madaidza vamwe,",
                     "Musandipfuure"
                 ]
             }
@@ -6251,9 +6295,9 @@
                     "Nguva’yo yekunamata,",
                     "Naiyo takomborerwa,",
                     "Inotipa kukumbira,",
-                    "Kuna Baba wekudenga,",
+                    "Kuna Baba vekudenga,",
                     "Munguva dzekutambudzwa,",
-                    "Mwoyo yedu yanyaradzwa,",
+                    "Moyo yedu yanyaradzwa,",
                     "Yapukunyuka kubatwa,",
                     "Ne’yo nguva yekutenda"
                 ]
@@ -6262,13 +6306,13 @@
                 "type": "verse",
                 "index": 2,
                 "lines": [
-                    "Nguva’yo yekunamata ,",
-                    "Tapinda’vo kukumbira ,",
-                    "Kuna Iye warindira   ,",
-                    "Isu kutikomborera ,",
-                    "Ngekuti wandidaidza  ,",
-                    "Mutsa wake ndasimbira  ,",
-                    "Vachabvisa zvakaipa   ,",
+                    "Nguva’yo yekunamata,",
+                    "Tapinda’wo kukumbira,",
+                    "Kuna Iye warindira,",
+                    "Isu kutikomborera,",
+                    "Ngekuti wandidaidza,",
+                    "Mutsa wake ndasimbira,",
+                    "Vachabvisa zvakaipa,",
                     "Panguva yekunamata"
                 ]
             },
@@ -6298,9 +6342,9 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "Basa reviki rapera,",
-                    "Sabata rimwe rawamba,",
-                    "Mwoyo wangu muzorore,",
+                    "Basa revhiki rapera,",
+                    "Sabata rimwe ravamba,",
+                    "Moyo wangu uzorore,",
                     "Musi wakakomborerwa"
                 ]
             },
@@ -6319,7 +6363,7 @@
                 "index": 3,
                 "lines": [
                     "Ngoma dzedu dzinokwira,",
-                    "Serusensi rwekudtenda,",
+                    "Serusensi rwekutenda,",
                     "Kuna Jesu tigashire,",
                     "Kuzorora kwatapira"
                 ]
@@ -6328,8 +6372,8 @@
                 "type": "verse",
                 "index": 4,
                 "lines": [
-                    "Runyararo rwemumwoyo,",
-                    "Ririchitsidzo chaMwari,",
+                    "Runyararo rwemumoyo,",
+                    "Riri chitsidzo chaMwari,",
                     "Arikutigadzirira,",
                     "Ruzororo rwekudenga"
                 ]
@@ -6347,8 +6391,8 @@
                 "index": 1,
                 "lines": [
                     "Murindire nhasi, nguva yapfupika,",
-                    "Rinda musatadze, MaKristu namata,",
-                    "Nyama yanyorova, mandu inesimba,",
+                    "Rinda musatadze, maKristu namata,",
+                    "Nyama yanyorova, mhandu inesimba,",
                     "Rinda unamate, Jesu uchauya"
                 ]
             },
@@ -6356,7 +6400,7 @@
                 "type": "refrain",
                 "lines": [
                     "O ri… ndira, O na…mata,",
-                    "Rindira masikati nemudima ,",
+                    "Rindira masikati nemudima,",
                     "MaKristu rindira"
                 ]
             },
@@ -6366,7 +6410,7 @@
                 "lines": [
                     "Muka mukurara, rega kupokana,",
                     "Chipo chirichako, zorora kudenga,",
-                    "Rindira MaKristu, Jesu warindira,",
+                    "Rindira maKristu, Jesu warindira,",
                     "Dakara dikita rabuda pahuma"
                 ]
             },
@@ -6382,7 +6426,7 @@
                 "type": "verse",
                 "index": 3,
                 "lines": [
-                    "Daira Jesu’wo iripetyo mhandu,",
+                    "Daira Jesu’wo, iripedyo mhandu,",
                     "Sungisa mapfumo, achauya Jesu,",
                     "Nguva ichiripo musanonokezve,",
                     "Rindira maKristu, rindira namata"
@@ -6426,8 +6470,8 @@
                 "index": 2,
                 "lines": [
                     "Chengeta Sabata, mum’kudze’di Jesu,",
-                    "Wakati, Ndirinzira, Idi Neupenyu,",
-                    "Kuti timuteere Jesu pasi pano ,",
+                    "Wakati, Ndirinzira, Idi neUpenyu,",
+                    "Kuti timuteere Jesu pasi pano,",
                     "Anotipa kudenga kugara ikwoyo"
                 ]
             },
@@ -6443,8 +6487,8 @@
                 "index": 3,
                 "lines": [
                     "Musi unoyera, ngatiimbe nhasi,",
-                    "Zviyimbo zvekutenda Jesu Muponesi ,",
-                    "O, Mponesi wemutsa, ngerudo rukuru ,",
+                    "Zviyimbo zvekutenda Jesu Muponesi,",
+                    "O, M’ponesi wemutsa, ngerudo rukuru,",
                     "Tatenda ngechitsidzo, munogara nesu"
                 ]
             },
@@ -6467,10 +6511,10 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "Musi wekuzorora, Musi werufaro ,",
+                    "Musi wekuzorora, musi werufaro,",
                     "Musi wekubatsira vakanaka avo,",
-                    "Musi’wo zvengerosi dzichiri kukudza,",
-                    "Ozofugama pamberi paMwari, Jehova"
+                    "Musi’wo zvengirozi dzichiri kukudza,",
+                    "Ozopfugama pamberi paMwari, Jehova"
                 ]
             },
             {
@@ -6480,7 +6524,7 @@
                     "Musi wekubatsira avo vatambudzwa,",
                     "Semunda wakanaka, Edeni yoyera,",
                     "Setsime yerufaro mupasi renyota,",
-                    "Musi’wo sepaPisgah, Toona kudanga"
+                    "Musi’wo sepaPisgah, toona kudenga"
                 ]
             },
             {
@@ -6488,7 +6532,7 @@
                 "index": 3,
                 "lines": [
                     "Musi wekutondera basa reMusiki,",
-                    "Musi kutipangidza, Todisa zva Mwari,",
+                    "Musi kutipangidza, todisa zva Mwari,",
                     "Musi wekutipazvo zvimwe zvakanaka,",
                     "Totsvaka ruzororo, rwe musha kudenga"
                 ]
@@ -6506,23 +6550,25 @@
                 "index": 1,
                 "lines": [
                     "O, Chikoro cheSabata",
-                    "Nzwimbo yakanaka",
-                    "Mwoyo urikutondera",
+                    "Nzvimbo yakanaka",
+                    "Moyo urikutondera",
                     "Kupinda m’Sabata"
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Sabata… ranaka…, Sabata… ranaka…",
-                    "Mwoyo urikutondera, Kupinda m’Sabata"
+                    "Sabata… ranaka…,",
+                    "Sabata… ranaka…",
+                    "Moyo urikutondera,",
+                    "Kupinda m’Sabata"
                 ]
             },
             {
                 "type": "verse",
                 "index": 2,
                 "lines": [
-                    "Pano mwoyo wakatanga",
+                    "Pano moyo wakatanga",
                     "ZvaJesu kuziva,",
                     "Nekutsvaka nzira yake",
                     "Ndawana Sabata"
@@ -6531,8 +6577,10 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Sabata… ranaka…, Sabata… ranaka…",
-                    "Mwoyo urikutondera, Kupinda m’Sabata"
+                    "Sabata… ranaka…,",
+                    "Sabata… ranaka…",
+                    "Moyo urikutondera,",
+                    "Kupinda m’Sabata"
                 ]
             },
             {
@@ -6548,8 +6596,10 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Sabata… ranaka…, Sabata… ranaka…",
-                    "Mwoyo urikutondera, Kupinda m’Sabata"
+                    "Sabata… ranaka…,",
+                    "Sabata… ranaka…",
+                    "Moyo urikutondera,",
+                    "Kupinda m’Sabata"
                 ]
             }
         ],
@@ -6558,13 +6608,13 @@
     {
         "index": "095",
         "number": 95,
-        "title": "Tachengetwa Viki Rese",
+        "title": "Tachengetwa Vhiki Rese",
         "lyrics": [
             {
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "Mwari watichengeta muiri viki rese",
+                    "Mwari watichengeta muiri vhiki rese",
                     "Nhasi tiri kutsvaka chikomborero chake",
                     "Sabata rakanaka kupinda rimwe zuva",
                     "Sabata rakanaka kupinda rimwe zuva"
@@ -6574,10 +6624,10 @@
                 "type": "verse",
                 "index": 2,
                 "lines": [
-                    "Tirikutswaka mutsa ngezita’ro raJesu",
+                    "Tirikutsvaka mutsa ngezita’ro raJesu",
                     "Touya kubatsirwa, bvisa zvitema zvedu",
-                    "Tinozorora nhasi kubva basa reviki",
-                    "Tinozorora nhasi kubva basa reviki"
+                    "Tinozorora nhasi kubva basa revhiki",
+                    "Tinozorora nhasi kubva basa revhiki"
                 ]
             },
             {
@@ -6641,8 +6691,8 @@
                 "index": 1,
                 "lines": [
                     "Tanzwa kunakisisa, Jesu aponesa",
-                    "Iro soko raura, Jesu aponesa",
-                    "Ziwisa nyika dzese, Kumhiri’yo kwenyanza",
+                    "Iro soko taura, Jesu aponesa",
+                    "Zivisa nyika dzese, kumhiri’yo kwenyanza",
                     "Tenzi anotituma, Jesu aponesa"
                 ]
             },
@@ -6652,7 +6702,7 @@
                 "lines": [
                     "Tumiranyi panyanza, Jesu aponesa",
                     "Udzanyi vanyangadzi, Jesu aponesa",
-                    "Imbanyi’vo zvitsuwa, Kana vari panyanza",
+                    "Imbanyi’vo zvitsuwa, kana vari panyanza",
                     "Pasi richazorinzwa, Jesu aponesa"
                 ]
             },
@@ -6660,10 +6710,10 @@
                 "type": "verse",
                 "index": 3,
                 "lines": [
-                    "Imbanyi mudambudzo, Jesu aponeswa",
-                    "Ngeupenyu nerufo, Jesu aponeswa",
-                    "Imbanyi nekupfawa, Mwoyo unoda mutsa",
-                    "Imbiranyi paguva, Jesu aponeswa"
+                    "Imbanyi mudambudzo, Jesu aponesa",
+                    "Ngeupenyu nerufu, Jesu aponesa",
+                    "Imbanyi nekupfawa, moyo unoda mutsa",
+                    "Imbiranyi paguva, Jesu aponesa"
                 ]
             },
             {
@@ -6671,9 +6721,9 @@
                 "index": 4,
                 "lines": [
                     "Ipa inzwi pamweya, Jesu aponesa",
-                    "Kuti ndudzi dzizoda, Jesu aponeswa",
-                    "Daidza kuponeswa, Mumakomo neninga",
-                    "Rwiyo rwekukurira, Jesu aponeswa"
+                    "Kuti ndudzi dzizoda, Jesu aponesa",
+                    "Daidza kuponeswa, mumakomo neninga",
+                    "Rwiyo rwekukurira, Jesu aponesa"
                 ]
             }
         ],
@@ -6697,8 +6747,10 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Ndizvo mwoyo hautyi, Munditungamire’di",
-                    "Ndinoenda kwese kwese, Ndikuteera ini"
+                    "Ndizvo moyo hautyi,",
+                    "Munditungamire’di",
+                    "Ndinoenda kwese kwese,",
+                    "Ndikuteera ini"
                 ]
             },
             {
@@ -6714,8 +6766,10 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Ndizvo mwoyo hautyi, Munditungamire’di",
-                    "Ndinoenda kwese kwese, Ndikuteera ini"
+                    "Ndizvo moyo hautyi,",
+                    "Munditungamire’di",
+                    "Ndinoenda kwese kwese,",
+                    "Ndikuteera ini"
                 ]
             },
             {
@@ -6731,8 +6785,10 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Ndizvo mwoyo hautyi, Munditungamire’di",
-                    "Ndinoenda kwese kwese, Ndikuteera ini"
+                    "Ndizvo moyo hautyi,",
+                    "Munditungamire’di",
+                    "Ndinoenda kwese kwese,",
+                    "Ndikuteera ini"
                 ]
             },
             {
@@ -6741,15 +6797,17 @@
                 "lines": [
                     "Muponesi garai neni",
                     "Mundione munzira",
-                    "Kuti ndizoswika ini",
+                    "Kuti ndizosvika ini",
                     "Kumusha wekudenga"
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Ndizvo mwoyo hautyi, Munditungamire’di",
-                    "Ndinoenda kwese kwese, Ndikuteera ini"
+                    "Ndizvo moyo hautyi,",
+                    "Munditungamire’di",
+                    "Ndinoenda kwese kwese,",
+                    "Ndikuteera ini"
                 ]
             }
         ],
@@ -6766,7 +6824,7 @@
                 "lines": [
                     "Apo ndinozotondera",
                     "Muchinjiko waM’ponesi",
-                    "Zviri zvangu ndinoshora",
+                    "Zviro zvangu ndinoshora",
                     "Zvese’zvo hazvibatsiri"
                 ]
             },
@@ -6775,7 +6833,7 @@
                 "index": 2,
                 "lines": [
                     "Ona maropa anobva",
-                    "Musoro diti mawoko",
+                    "Musoro diti maoko",
                     "Hakuna rudo rumweba",
                     "Neurombo hwakadaro"
                 ]
@@ -6817,7 +6875,7 @@
                     "Isu tinokomborerwa",
                     "Unonzwa minamato",
                     "O tashaya runyararo",
-                    "Tinorwadzwa mumwoyo",
+                    "Tinorwadzwa mumoyo",
                     "Kuti tisabvumira’zvo",
                     "Zvese kuna Jesu’yo"
                 ]
