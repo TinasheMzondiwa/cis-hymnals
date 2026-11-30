@@ -15,6 +15,8 @@ import sys
 
 HTML_TAG_RE = re.compile(r'<\/?(?:br|p|i|b|font|span|div|h[1-6]|em|strong)[^>]*>', re.IGNORECASE)
 REPLACEMENT_CHAR_RE = re.compile(r'[\ufffd\x00]')
+WORD_CHAR_RE = re.compile(r'\w')
+STRAY_DELIMITER_RE = re.compile(r'^[;:]\s+')
 
 class ValidationResult:
     def __init__(self, use_github_annotations=False):
@@ -209,6 +211,12 @@ def validate_hymnal_file(file_path, result):
 
                 if not line.strip():
                     result.add_error(f"{line_id} is empty or whitespace-only", rel_path)
+
+                if not WORD_CHAR_RE.search(line):
+                    result.add_error(f"{line_id} contains no letters or digits (only punctuation): '{line}'", rel_path)
+
+                if STRAY_DELIMITER_RE.search(line) or line.strip() in (";", ":"):
+                    result.add_error(f"{line_id} starts with stray delimiter punctuation: '{line}'", rel_path)
 
                 if HTML_TAG_RE.search(line):
                     result.add_error(f"{line_id} contains raw HTML tag: '{line[:40]}...'", rel_path)
