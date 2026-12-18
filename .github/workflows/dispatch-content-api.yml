@@ -13,12 +13,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Dispatch changed hymn catalogs
         env:
           GH_TOKEN: ${{ secrets.CIS_CONTENT_API_DISPATCH_TOKEN }}
           SOURCE_SHA: ${{ github.sha }}
           SOURCE_BEFORE: ${{ github.event.before }}
         run: |
+          set -euo pipefail
           FILES=$(git diff --name-only "$SOURCE_BEFORE" "$SOURCE_SHA" -- 'v2/*.json' 'v2/**/*.json' | jq -R -s -c 'split("\n") | map(select(length > 0))')
           gh api repos/Faith-Unfeigned/cis-content-api/dispatches --method POST \
             --field event_type=hymnals-updated \
