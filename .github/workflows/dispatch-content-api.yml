@@ -3,8 +3,7 @@ name: Notify content API
 on:
   push:
     branches: [main]
-    paths:
-      - "v2/**"
+    paths: ["v2/**"]
 
 permissions:
   contents: read
@@ -13,12 +12,15 @@ jobs:
   notify:
     runs-on: ubuntu-latest
     steps:
-      - name: Notify content API repository
+      - uses: actions/checkout@v4
+      - name: Dispatch changed hymn catalogs
         env:
           GH_TOKEN: ${{ secrets.CIS_CONTENT_API_DISPATCH_TOKEN }}
           SOURCE_SHA: ${{ github.sha }}
+          SOURCE_BEFORE: ${{ github.event.before }}
         run: |
-          gh api repos/Faith-Unfeigned/cis-content-api/dispatches \
-            --method POST \
+          FILES=$(git diff --name-only "$SOURCE_BEFORE" "$SOURCE_SHA" -- 'v2/*.json' 'v2/**/*.json' | jq -R -s -c 'split("\n") | map(select(length > 0))')
+          gh api repos/Faith-Unfeigned/cis-content-api/dispatches --method POST \
             --field event_type=hymnals-updated \
-            --field client_payload[source_sha]="$SOURCE_SHA"
+            --field client_payload[source_sha]="$SOURCE_SHA" \
+            --field client_payload[source_files_json]="$FILES"
