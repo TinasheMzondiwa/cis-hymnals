@@ -17849,23 +17849,30 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "See, Israel’s gentle shepherd stands, With all engaging charms;    Hark, how He calls the tender lambs, 9And folds them in His arms!"
+                    "See, Israel's gentle shepherd stands,",
+                    "With all engaging charms;",
+                    "Hark, how He calls the tender lambs,",
+                    "And folds them in His arms!"
                 ]
             },
             {
                 "type": "verse",
                 "index": 2,
                 "lines": [
-                    "‘Permit them to approach,” He cries “Nor scorn their humble name;",
-                    "For ‘twas to bless such souls as these, The Lord of angels came.”"
+                    "\"Permit them to approach,\" He cries,",
+                    "\"Nor scorn their humble name;",
+                    "For 'twas to bless such souls as these,",
+                    "The Lord of angels came.\""
                 ]
             },
             {
                 "type": "verse",
                 "index": 3,
                 "lines": [
-                    "We bring them, Lord, in thankful hands, And yield them up to Thee;",
-                    "Joyful we ourselves are Thine, Thine let our off spring be."
+                    "We bring them, Lord, in thankful hands,",
+                    "And yield them up to Thee;",
+                    "Joyful we ourselves are Thine,",
+                    "Thine let our offspring be."
                 ]
             }
         ],
