@@ -2,148 +2,175 @@
     {
         "key": "english",
         "title": "Christ In Song",
-        "language": "English"
+        "language": "English",
+        "source": "english/english.json"
     },
     {
         "key": "tswana",
         "title": "Keresete Mo Kopelong",
-        "language": "Tswana"
+        "language": "Tswana",
+        "source": "tswana/tswana.json"
     },
     {
         "key": "sotho",
         "title": "Keresete Pineng",
-        "language": "Sotho"
+        "language": "Sotho",
+        "source": "sotho/sotho.json"
     },
     {
         "key": "chichewa",
         "title": "Khristu Mu Nyimbo",
-        "language": "Chichewa"
+        "language": "Chichewa",
+        "source": "chichewa/chichewa.json"
     },
     {
         "key": "tonga",
         "title": "Kristu Mu Nyimbo",
         "language": "Tonga",
-        "refrain_label": "Ciindululo"
+        "refrain_label": "Ciindululo",
+        "source": "tonga/tonga.json"
     },
     {
         "key": "shona",
         "title": "Kristu MuNzwiyo",
-        "language": "Shona"
+        "language": "Shona",
+        "source": "shona/shona.json"
     },
     {
         "key": "venda",
         "title": "Ngosha YaDzingosha",
-        "language": "Venda"
+        "language": "Venda",
+        "source": "venda/venda.json"
     },
     {
         "key": "swahili",
         "title": "Nyimbo Za Kristo",
-        "language": "Swahili"
+        "language": "Swahili",
+        "source": "swahili/swahili.json"
     },
     {
         "key": "ndebele",
         "title": "UKrestu Esihlabelelweni",
-        "language": "Ndebele/IsiZulu"
+        "language": "Ndebele/IsiZulu",
+        "source": "ndebele/ndebele.json"
     },
     {
         "key": "xhosa",
         "title": "UKristu Engomeni",
-        "language": "IsiXhosa"
+        "language": "IsiXhosa",
+        "source": "isiXhosa/xhosa.json"
     },
     {
         "key": "xitsonga",
         "title": "Risima Ra Vuyimbeleri",
-        "language": "Xitsonga"
+        "language": "Xitsonga",
+        "source": "xitsonga/xitsonga.json"
     },
     {
         "key": "gikuyu",
         "title": "Nyimbo cia Agendi",
-        "language": "Kikuyu"
+        "language": "Kikuyu",
+        "source": "kikuyu/gikuyu.json"
     },
     {
         "key": "abagusii",
         "title": "Ogotera kw'ogotogia Nyasae",
-        "language": "Abagusii"
+        "language": "Abagusii",
+        "source": "abagusii/abagusii.json"
     },
     {
         "key": "dholuo",
         "title": "Wende Nyasaye",
-        "language": "Dholuo"
+        "language": "Dholuo",
+        "source": "dholuo/dholuo.json"
     },
     {
         "key": "sdah",
         "title": "SDA Hymnal",
-        "language": "English"
+        "language": "English",
+        "source": "english/sdah.json"
     },
     {
         "key": "kinyarwanda",
         "title": "Indirimbo Zo Guhimbaza Imana",
         "language": "Kinyarwanda",
-        "refrain_label": "Gusubiramo"
+        "refrain_label": "Gusubiramo",
+        "source": "kinyarwanda/kinyarwanda.json"
     },
     {
         "key": "pt",
         "title": "Hinàrio Adventista Do Sétiomo Dia",
         "language": "Portuguesa",
-        "refrain_label": "Côro"
+        "refrain_label": "Côro",
+        "source": "portuguese/pt.json"
     },
     {
         "key": "es",
         "title": "Himnario Adventista",
         "language": "Español",
-        "refrain_label": "Coro"
+        "refrain_label": "Coro",
+        "source": "español/es.json"
     },
     {
         "key": "dg",
         "title": "Donnez-Lui Gloire",
         "language": "Français",
-        "refrain_label": "Refrain"
+        "refrain_label": "Refrain",
+        "source": "français/dg.json"
     },
     {
         "key": "ru",
         "title": "Гимн адвентистов седьмого дня",
         "language": "русский язык",
-        "refrain_label": "Припев"
+        "refrain_label": "Припев",
+        "source": "russian/ru.json"
     },
     {
         "key": "tumbuka",
         "title": "Nyimbo za Mpingo wa SDA",
-        "language": "Tumbuka"
+        "language": "Tumbuka",
+        "source": "tumbuka/tumbuka.json"
     },
     {
         "key": "sepedi",
         "title": "Kreste Ka Kopelo",
         "language": "Sepedi",
-        "refrain_label": "Pušulošo"
+        "refrain_label": "Pušulošo",
+        "source": "sepedi/sepedi.json"
     },
     {
         "key": "icibemba",
         "title": "Kristu Mu Nyimbo",
         "language": "Icibemba",
-        "refrain_label": "Cibwekesho"
+        "refrain_label": "Cibwekesho",
+        "source": "icibemba/icibemba.json"
     },
     {
         "key": "twi",
         "title": "SDA Twi Hymnal",
         "language": "Twi",
-        "refrain_label": "Nnyeso"
+        "refrain_label": "Nnyeso",
+        "source": "twi/twi.json"
     },
     {
         "key": "afrikaans",
         "title": "Advent Lofliedere",
         "language": "Afrikaans",
-        "refrain_label": "Refrein"
+        "refrain_label": "Refrein",
+        "source": "afrikaans/afrikaans.json"
     },
     {
         "key": "luganda",
         "title": "Enyimba Za Kristo",
         "language": "Luganda",
-        "refrain_label": "CHORUS"
+        "refrain_label": "CHORUS",
+        "source": "luganda/luganda.json"
     },
     {
         "key": "silozi",
         "title": "Kelesite Mwa Lipina",
         "language": "Silozi",
-        "refrain_label": "Makutelo"
+        "refrain_label": "Makutelo",
+        "source": "silozi/silozi.json"
     }
 ]
