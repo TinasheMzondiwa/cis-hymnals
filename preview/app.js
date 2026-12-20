@@ -241,12 +241,19 @@ document.addEventListener('DOMContentLoaded', () => {
         `;
     }
 
+    function normalizeSearchText(str) {
+        return str
+            ? str.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+            : '';
+    }
+
     // Search Filtering
     searchInput.addEventListener('input', (e) => {
-        const term = e.target.value.toLowerCase();
+        const rawTerm = e.target.value;
+        const term = normalizeSearchText(rawTerm);
 
         // Toggle Clear Button
-        if (term.length > 0) {
+        if (rawTerm.length > 0) {
             clearSearchBtn.classList.remove('hidden');
         } else {
             clearSearchBtn.classList.add('hidden');
@@ -254,8 +261,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
         const filtered = allHymns.filter(h =>
             h.number.toString().includes(term) ||
-            (h.title && h.title.toLowerCase().includes(term)) ||
-            (h.title_english && h.title_english.toLowerCase().includes(term))
+            normalizeSearchText(h.title).includes(term) ||
+            normalizeSearchText(h.title_english).includes(term)
         );
         renderHymnList(filtered);
     });
