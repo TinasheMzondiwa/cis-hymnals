@@ -2036,7 +2036,8 @@
                 "type": "verse",
                 "index": 4,
                 "lines": [
-                    "Inqaba neDwala lethu, U yiSiphephelo sethu       Hlal’ eduze Msizi wethu, U yiSiphephelo sethu"
+                    "Inqaba neDwala lethu, U yiSiphephelo sethu",
+                    "Hlal’ eduze Msizi wethu, U yiSiphephelo sethu"
                 ]
             },
             {
@@ -2047,7 +2048,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "033",
@@ -11317,7 +11318,9 @@
                 "lines": [
                     "Asakhil’ impela lapha,",
                     "Si ngabahamb’ emhlabeni;",
-                    "Umoya weth’ u thokozaSi cabang’ umuz’ ozayo    Si cabang’ umuz’ ozayo."
+                    "Umoya weth’ u thokoza",
+                    "Si cabang’ umuz’ ozayo",
+                    "Si cabang’ umuz’ ozayo."
                 ]
             },
             {
@@ -11354,7 +11357,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "190",
@@ -12132,11 +12135,14 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Wang’ khip’ odaken’ ol’bishayo     Wangiqinisa eDwaleni     Wafak’ ingoma kimi namhla     Wokuvula Haleluya!"
+                    "Wang’ khip’ odaken’ ol’bishayo",
+                    "Wangiqinisa eDwaleni",
+                    "Wafak’ ingoma kimi namhla",
+                    "Wokuvula Haleluya!"
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "202",
@@ -13676,7 +13682,8 @@
                 "type": "verse",
                 "index": 2,
                 "lines": [
-                    "Ngenxa yem’sebenzi yami, Yek’ uthando lomsa!    Walenga Yena emthini, Ku yamangalisa!"
+                    "Ngenxa yem’sebenzi yami, Yek’ uthando lomsa!",
+                    "Walenga Yena emthini, Ku yamangalisa!"
                 ]
             },
             {
@@ -13706,7 +13713,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "228",
