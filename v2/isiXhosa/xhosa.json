@@ -5176,8 +5176,8 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Lisikelelwe, lisikelwe Igama layo i-Nkosi;",
-                    "Lisikelelwe, lisikelwe Igama layo i-Nkosi."
+                    "Lisikelelwe, lisikelelwe Igama layo i-Nkosi;",
+                    "Lisikelelwe, lisikelelwe Igama layo i-Nkosi."
                 ]
             },
             {
@@ -5191,8 +5191,8 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Lisikelelwe, lisikelwe Igama layo i-Nkosi;",
-                    "Lisikelelwe, lisikelwe Igama layo i-Nkosi."
+                    "Lisikelelwe, lisikelelwe Igama layo i-Nkosi;",
+                    "Lisikelelwe, lisikelelwe Igama layo i-Nkosi."
                 ]
             },
             {
@@ -5206,12 +5206,12 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Lisikelelwe, lisikelwe Igama layo i-Nkosi;",
-                    "Lisikelelwe, lisikelwe Igama layo i-Nkosi."
+                    "Lisikelelwe, lisikelelwe Igama layo i-Nkosi;",
+                    "Lisikelelwe, lisikelelwe Igama layo i-Nkosi."
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "084",
@@ -17618,9 +17618,9 @@
                 "index": 1,
                 "lines": [
                     "O, usizi nobuhlungu, Ngexesha ndizithanda;",
-                    "Ngekratsi ndithi kuYesu: Oku kwam, kokwam ndedwa;",
+                    "Ngekratshi ndithi kuYesu: Oku kwam, kokwam ndedwa;",
                     "Oku kwam, kokwam ndedwa; Oku kwam, kokwam ndedwa.",
-                    "Ngekratsi ndithi kuYesu: Oku kwam, kokwam ndedwa."
+                    "Ngekratshi ndithi kuYesu: Oku kwam, kokwam ndedwa."
                 ]
             },
             {
@@ -17654,7 +17654,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "299",
