@@ -282,7 +282,7 @@
                 "lines": [
                     "Hu tshee kule naa hayani? Ndi vhudzisa Mune wanga,",
                     "A ri ’vhusiku ho fhela, hu da madautsha",
-                    "Zwino u songo tsha lila, kondelela ,da ri tuwe,",
+                    "Zwino u songo tsha lila, kondelela, da ri tuwe,",
                     "Ro swika zwino tshedzani, tshe tshi sa fheliho."
                 ]
             },
@@ -317,7 +317,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "006",
@@ -388,7 +388,7 @@
                 "type": "verse",
                 "index": 5,
                 "lines": [
-                    "Vhavhi ,pfani ni a vhidzwa, Khotsi U tshe O lindela;",
+                    "Vhavhi, pfani ni a vhidzwa, Khotsi U tshe O lindela;",
                     "tavhanyani hu do valwa, a sathu u ri: \"Ho valwa.\""
                 ]
             },
@@ -400,7 +400,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "007",
@@ -441,7 +441,7 @@
                 "type": "verse",
                 "index": 3,
                 "lines": [
-                    "3.Na vhana vha re vhatuku, vha funa Murena",
+                    "Na vhana vha re vhatuku, vha funa Murena",
                     "Ndi vhakhethwa vha Yehova, Muvhumbi washu."
                 ]
             },
@@ -453,7 +453,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "008",
@@ -937,7 +937,7 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "1, Yesu U a mpfuna, na Bivhili i ralo;",
+                    "Yesu U a mpfuna, na Bivhili i ralo;",
                     "Vhana ndi vha Murena, Maanda avho ndi Ene."
                 ]
             },
@@ -952,7 +952,7 @@
                 "type": "verse",
                 "index": 2,
                 "lines": [
-                    "2, Yesu U a mpfuna, ndi Ene O ’pfelaho;",
+                    "Yesu U a mpfuna, ndi Ene O ’pfelaho;",
                     "Muvula litadulu, ntanzwe zwivhini zwanga."
                 ]
             },
@@ -994,7 +994,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "016",
@@ -1941,7 +1941,7 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "U duvha la muya wanga, Ú tsini swiswi a liho.",
+                    "U duvha la muya wanga, U tsini swiswi a liho.",
                     "Hu sa de swiswi la dzumba tshifhatuwo Tshau Yesu."
                 ]
             },
@@ -1958,7 +1958,7 @@
                 "index": 3,
                 "lines": [
                     "Matsheloni, madekwana, dzula na nne U ndededze,",
-                    "Musi vhusiku ho swika, Ú sin a nne thi nga tshili."
+                    "Musi vhusiku ho swika, U sin a nne thi nga tshili."
                 ]
             },
             {
@@ -1970,7 +1970,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "032",
@@ -2317,7 +2317,7 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "1.Khwathisani kha ipfi la Yesu, na vhukati ha mifhirifhiri,",
+                    "Khwathisani kha ipfi la Yesu, na vhukati ha mifhirifhiri,",
                     "Ndi lone fhedzi lire na Maanda, a u fhenya milingo."
                 ]
             },
@@ -2359,7 +2359,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "039",
@@ -2370,7 +2370,7 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "1.Fulufhelo langa li kha malofha awe avhudi,",
+                    "Fulufhelo langa li kha malofha awe avhudi,",
                     "Ndi nga si di-fulufhele, ndi tikwa nga dzina lawe."
                 ]
             },
@@ -2427,7 +2427,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "040",
@@ -2527,7 +2527,7 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "1.Mudzimu a vhe na’nwi nothe, a ni tshimbidze nga ndila,",
+                    "Mudzimu a vhe na’nwi nothe, a ni tshimbidze nga ndila,",
                     "A ni vhiele luhura, ri dovhe ri vhonane hafhu."
                 ]
             },
@@ -2584,7 +2584,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "042",
@@ -2595,7 +2595,7 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "1.Ri tshi tangana na vhahashu, hu vha na dakalo,",
+                    "Ri tshi tangana na vhahashu, hu vha na dakalo,",
                     "Zwi ro pfisa vhutungu, musi ri tshi vho fhambana."
                 ]
             },
@@ -2624,7 +2624,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "043",
@@ -5573,7 +5573,7 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "1.Ni songo i hangwa Savhatha ya Mudzimu,",
+                    "Ni songo i hangwa Savhatha ya Mudzimu,",
                     "Ndi yone yo khethwaho kha maduvha othe;",
                     "Ro fanele u awela mishumoni yashu-vho,",
                     "Yesu a tshi ri sika, o sila Savhatha."
@@ -5591,7 +5591,7 @@
                 "index": 2,
                 "lines": [
                     "Vhulunga Savhatha, hulisani Mudzimu,",
-                    "O ri sumbedza ná¸’la ya u ya tadulu;",
+                    "O ri sumbedza nḓila ya u ya tadulu;",
                     "Ro fanela u tevhedza, Mutshidzi washu Yesu,",
                     "U ri neamadi a vhutshilo ha-vhudi."
                 ]
@@ -5621,7 +5621,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "093",
@@ -5632,7 +5632,7 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "1.duvha la u awela, duvha la dakalo,",
+                    "duvha la u awela, duvha la dakalo,",
                     "li tusa matungu, na zwothe zwi dinaho;",
                     "Vha a mu renda nga-lo, na vha makoleni,",
                     "Vha tshi mu khoda vha ri, nd Mukhethwa-Khethwa."
@@ -5659,7 +5659,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "094",
@@ -5670,7 +5670,7 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "1.Ndi tshikolo tsha Savhatha,",
+                    "Ndi tshikolo tsha Savhatha,",
                     "Tshi takadza mbilu",
                     "Mbilu yanga i elelwa,",
                     "duvha la Savhatha."
@@ -5724,7 +5724,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "095",
@@ -5735,7 +5735,7 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "1.Murena wo ri linda kha maduvha a vhege,",
+                    "Murena wo ri linda kha maduvha a vhege,",
                     "Ri nee Phathutshedzo musi ri phanda hau,",
                     "Heli duvha lavhudi li sumbedza zwIdaho,",
                     "Heli duvha lavhudi li sumbedza zwIdaho."
@@ -5772,7 +5772,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "096",
@@ -5783,7 +5783,7 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "1.Ro takala namusi, Nga vhuawelo hashu",
+                    "Ro takala namusi, Nga vhuawelo hashu",
                     "Hu a ri takadzesa, Sa u da ha madautsha."
                 ]
             },
@@ -5804,7 +5804,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "097",
@@ -5815,7 +5815,7 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "1.Ro pfa nga ha Murena, Yesu ndi Mutshidzi;",
+                    "Ro pfa nga ha Murena, Yesu ndi Mutshidzi;",
                     "Vhudzani tshakha dzothe, nga Yesu Murena,",
                     "Vhidzelela kha shango, na kha malwanzhe othe,",
                     "Yesu u a ni vhidza, ndi Ene Mutshidzi."
@@ -5852,7 +5852,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "098",
@@ -5863,7 +5863,7 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "1.Kha ndi ende na Mutshidzi, Ndi ndothe a thi koni",
+                    "Kha ndi ende na Mutshidzi, Ndi ndothe a thi koni",
                     "Ndi Mu pfe e tsini na nne, A tshi n-kuvhatedza."
                 ]
             },
@@ -5920,7 +5920,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "099",
@@ -5931,7 +5931,7 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "1.Ndi tshi sedza tshifhambano",
+                    "Ndi tshi sedza tshifhambano",
                     "Ho felaho Yesu wanga",
                     "Lupfumo na u dihudza hanga",
                     "Zwothe ndi lifhedzi."
@@ -5968,7 +5968,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "100",
@@ -5979,7 +5979,7 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "1.Ri na thama khulu Yesu, O hwala zwivhi zwashu;",
+                    "Ri na thama khulu Yesu, O hwala zwivhi zwashu;",
                     "Zwo naka u isa khae, zwothe nga dzithabelo,",
                     "Ri xelelwa nga mulalo, Mu ngafha-ngafha nandi!",
                     "Nge ra si ise zwililo, Kha Yesu nga thabelo."
@@ -6006,7 +6006,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "101",
@@ -6017,7 +6017,7 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "1.Yesu u ri Idani hayani, U vhidza inwi namusi;",
+                    "Yesu u ri Idani hayani, U vhidza inwi namusi;",
                     "U si lambe musi wa u tshidzwa, U landulela mini?"
                 ]
             },
@@ -6074,7 +6074,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "102",
@@ -6085,7 +6085,7 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "1.Mueni munangoni, kha dzhene;",
+                    "Mueni munangoni, kha dzhene;",
                     "Ndi kale o lindela, kha dzhene",
                     "Mueni A songo huma, kha dzhene ndi Mukhethwa,",
                     "Yesu murwa wa Khotsi, kha dzhene."
@@ -6122,7 +6122,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "103",
@@ -8734,7 +8734,7 @@
                 "index": 3,
                 "lines": [
                     "Mirado yothe yanga nga i rende Iwe,",
-                    "Nga ivhe i tendaho u shumisa nga¡’we.",
+                    "Nga ivhe i tendaho u shumisa nga ’we.",
                     "Nga i ime yo khwatha, na kha zwi kondaho,",
                     "I u shumele hothe, i sa vhilaeli."
                 ]
@@ -8750,7 +8750,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "147",
@@ -9228,7 +9228,7 @@
                     "Tshedza tshi khou aluwa tsha nwaha wa Savhatha,",
                     "Vhothe vha tshi isa ipfi, muvhuso wo no swika,",
                     "Ndo lavhelesa nga kule, hu khou penya Kanana",
-                    "Na vhudi ha ngei Salema, hu khou toá¸’zimela."
+                    "Na vhudi ha ngei Salema, hu khou todzimela."
                 ]
             },
             {
@@ -9252,7 +9252,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "155",
@@ -10396,7 +10396,7 @@
                 "index": 2,
                 "lines": [
                     "Khoroni dzi penyaho, Mudini wavhudi,",
-                    "Ndila ndi dza musuku, , A hu na vhusiku."
+                    "Ndila ndi dza musuku, A hu na vhusiku."
                 ]
             },
             {
@@ -10437,7 +10437,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "178",
@@ -11961,9 +11961,8 @@
                 "lines": [
                     "Lufuno lukhethwa!",
                     "Ndi bule hani tshimangadzo kha vhathu,",
-                    "nne nwana wa mutshinyi nda á¸",
-                    "’i penyiswa nga tshilidzi tshawe!",
-                    "Mufhumudzi oda!"
+                    "nne nwana wa mutshinyi nda ḓi penyiswa nga tshilidzi tshawe!",
+                    "Mufhumudzi o da!"
                 ]
             },
             {
@@ -11995,7 +11994,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "204",
@@ -13654,8 +13653,7 @@
                 "type": "refrain",
                 "lines": [
                     "Ndi nne ndila . . Ngoho . . Vhutshilo;",
-                    "Ndi nne ndila, Ndi nne ná¸",
-                    "’ila, na ngoho-vho na vhutshilo hothe,",
+                    "Ndi nne ndila, Ndi nne nḓila, na ngoho-vho na vhutshilo hothe,",
                     "A hu di na muthihi ha Khotsi, a sa di nga nne."
                 ]
             },
@@ -13671,8 +13669,7 @@
                 "type": "refrain",
                 "lines": [
                     "Ndi nne ndila . . Ngoho . . Vhutshilo;",
-                    "Ndi nne ndila, Ndi nne ná¸",
-                    "’ila, na ngoho-vho na vhutshilo hothe,",
+                    "Ndi nne ndila, Ndi nne nḓila, na ngoho-vho na vhutshilo hothe,",
                     "A hu di na muthihi ha Khotsi, a sa di nga nne."
                 ]
             },
@@ -13688,13 +13685,12 @@
                 "type": "refrain",
                 "lines": [
                     "Ndi nne ndila . . Ngoho . . Vhutshilo;",
-                    "Ndi nne ndila, Ndi nne ná¸",
-                    "’ila, na ngoho-vho na vhutshilo hothe,",
+                    "Ndi nne ndila, Ndi nne nḓila, na ngoho-vho na vhutshilo hothe,",
                     "A hu di na muthihi ha Khotsi, a sa di nga nne."
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "231",
@@ -14534,11 +14530,11 @@
                     "Khotsi ha nga furaleli Murwa wawe.",
                     "Na Muya U ya Mu thusa;",
                     "Na Muya U ya Mu thusa;",
-                    "U ri : Ndi thusa Murena."
+                    "U ri: Ndi thusa Murena."
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "244",
@@ -14964,8 +14960,7 @@
                 "index": 4,
                 "lines": [
                     "Murena, malofha aya o rothaho thavhani a bva ngafhi?",
-                    "’Ndo fhaladza malofha aya Ndi tshi toá¸",
-                    "’a muthu muthihi fhedzi,’",
+                    "’Ndo fhaladza malofha aya Ndi tshi toḓa muthu muthihi fhedzi,’",
                     "Murena, izwo zwanda zwo itwa’ni?",
                     "Zwo huvhadzwa vhusiku nga mirenzhe,",
                     "Zwo huvhadzwa vhusiku nga mirenzhe."
@@ -14984,7 +14979,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "250",
@@ -15346,7 +15341,7 @@
                 "index": 1,
                 "lines": [
                     "Wo ima sa thavha khethwa, Wo khwatha sa thavha,",
-                    "Muthu a fulufhela RaMaanda u do kunda."
+                    "Muthu a fulufhela RaMaanda u do kunda."
                 ]
             },
             {
@@ -15366,7 +15361,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "258",
@@ -16174,7 +16169,7 @@
                 "type": "verse",
                 "index": 2,
                 "lines": [
-                    "Ú a takadza, a vha a ri tutuwedzaho",
+                    "U a takadza, a vha a ri tutuwedzaho",
                     "Mueni u do thikha mbiluni mbuya."
                 ]
             },
@@ -16203,7 +16198,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "271",
@@ -17101,7 +17096,7 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Kovhela ¦ kovhela¦ kovhela¦ kovhela;",
+                    "Kovhela, kovhela, kovhela, kovhela;",
                     "Na zwivhuya ri nga zwi ita li tshi kovhela."
                 ]
             },
@@ -17118,7 +17113,7 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Kovhela ¦ kovhela¦ kovhela¦ kovhela;",
+                    "Kovhela, kovhela, kovhela, kovhela;",
                     "Na zwivhuya ri nga zwi ita li tshi kovhela."
                 ]
             },
@@ -17135,12 +17130,12 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Kovhela ¦ kovhela¦ kovhela¦ kovhela;",
+                    "Kovhela, kovhela, kovhela, kovhela;",
                     "Na zwivhuya ri nga zwi ita li tshi kovhela."
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "285",
@@ -17361,7 +17356,7 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Ndzhie Yesu , ndzhie Yesu",
+                    "Ndzhie Yesu, ndzhie Yesu",
                     "Ntsendedze ntshidze, ’ntakule ndo ralo’."
                 ]
             },
@@ -17376,7 +17371,7 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Ndzhie Yesu , ndzhie Yesu",
+                    "Ndzhie Yesu, ndzhie Yesu",
                     "Ntsendedze ntshidze, ’ntakule ndo ralo’."
                 ]
             },
@@ -17391,7 +17386,7 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Ndzhie Yesu , ndzhie Yesu",
+                    "Ndzhie Yesu, ndzhie Yesu",
                     "Ntsendedze ntshidze, ’ntakule ndo ralo’."
                 ]
             },
@@ -17406,7 +17401,7 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Ndzhie Yesu , ndzhie Yesu",
+                    "Ndzhie Yesu, ndzhie Yesu",
                     "Ntsendedze ntshidze, ’ntakule ndo ralo’."
                 ]
             },
@@ -17421,7 +17416,7 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Ndzhie Yesu , ndzhie Yesu",
+                    "Ndzhie Yesu, ndzhie Yesu",
                     "Ntsendedze ntshidze, ’ntakule ndo ralo’."
                 ]
             },
@@ -17436,12 +17431,12 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Ndzhie Yesu , ndzhie Yesu",
+                    "Ndzhie Yesu, ndzhie Yesu",
                     "Ntsendedze ntshidze, ’ntakule ndo ralo’."
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "290",
