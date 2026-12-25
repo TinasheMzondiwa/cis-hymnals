@@ -17845,7 +17845,8 @@
                 "type": "verse",
                 "index": 2,
                 "lines": [
-                    "Made amanxeba esono, Ngiyesab’ amabal’ abomvu;   Jesu, ngembes’ impilo yAkho, Ngize ngisind’ ekwahluleni."
+                    "Made amanxeba esono, Ngiyesab’ amabal’ abomvu;",
+                    "Jesu, ngembes’ impilo yAkho, Ngize ngisind’ ekwahluleni."
                 ]
             },
             {
@@ -17859,7 +17860,8 @@
                 "type": "verse",
                 "index": 3,
                 "lines": [
-                    "Ngikhalel’ ukuthethelelwa, Jesu, ngibon’ ‘ingub’ emhlophe;   Ngi ph’eyakho ngi lahla lena, Ngojabula ngihamba naWe."
+                    "Ngikhalel’ ukuthethelelwa, Jesu, ngibon’ ‘ingub’ emhlophe;",
+                    "Ngi ph’eyakho ngi lahla lena, Ngojabula ngihamba naWe."
                 ]
             },
             {
@@ -17873,7 +17875,8 @@
                 "type": "verse",
                 "index": 4,
                 "lines": [
-                    "Ngi buyiswa ngokufa kwakho, Ngenziwe nguYe ngaba mhlophe;   Ngi hlanjululwe yizwi lAkhe, Ngi khany’ekubuyeni kwAkhe."
+                    "Ngi buyiswa ngokufa kwakho, Ngenziwe nguYe ngaba mhlophe;",
+                    "Ngi hlanjululwe yizwi lAkhe, Ngi khany’ekubuyeni kwAkhe."
                 ]
             },
             {
@@ -17884,7 +17887,7 @@
                 ]
             }
         ],
-        "revision": 2
+        "revision": 3
     },
     {
         "index": "295",
