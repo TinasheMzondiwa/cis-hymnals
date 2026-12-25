@@ -21126,7 +21126,7 @@
                 "lines": [
                     "He is fitting up my mansion,",
                     "Which eternally shall stand,",
-                    "For my stay shall be transient,",
+                    "For my stay shall not be transient,",
                     "In that holy, happy land."
                 ]
             },
@@ -21171,7 +21171,7 @@
                 "index": 4,
                 "lines": [
                     "Death itself shall then be vanquished,",
-                    "And its stung shall be withdrawn;",
+                    "And its sting shall be withdrawn;",
                     "Shout for gladness, O ye ransomed!",
                     "Hail with joy the rising morn."
                 ]
@@ -21213,6 +21213,6 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     }
 ]
