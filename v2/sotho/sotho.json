@@ -1243,13 +1243,21 @@
         "type": "verse",
         "index": 1,
         "lines": [
+          "Tsoha moea u sebetse, U be mafolo-folo;",
+          "Phakisetsa leholimong, Moqhakeng o sa shoeng."
+        ]
+      },
+      {
+        "type": "verse",
+        "index": 2,
+        "lines": [
           "Molimo O ea U bitsa, Ka lentsoe le utloalang;",
           "Ke Eena ea fang moputso, Litakatsong tsa hao"
         ]
       },
       {
         "type": "verse",
-        "index": 2,
+        "index": 3,
         "lines": [
           "Leru la lipaki le teng Le ka u bolokang",
           "Lebala tse kamorao, Tsoela pele tseleng."
@@ -1257,14 +1265,14 @@
       },
       {
         "type": "verse",
-        "index": 3,
+        "index": 4,
         "lines": [
           "Ke ’Moloki Ea qalileng Lebelo la rona,",
           "Re tla bea maotong a hae Moputso oa rona."
         ]
       }
     ],
-    "revision": 1
+    "revision": 2
   },
   {
     "index": "021",
