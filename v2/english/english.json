@@ -11473,12 +11473,26 @@
                     "I could not live apart from Him,",
                     "I love to feel Him nigh;",
                     "And so we dwell together,",
-                    "My God and I."
+                    "My Lord and I."
                 ]
             },
             {
                 "type": "verse",
                 "index": 2,
+                "lines": [
+                    "Sometimes I’m faint and weary,",
+                    "He knows that I am weak,",
+                    "And as He bids me lean on Him,",
+                    "His help I gladly seek;",
+                    "He leads me in the paths of light,",
+                    "Beneath a sunny sky;",
+                    "And so we walk together,",
+                    "My Lord and I."
+                ]
+            },
+            {
+                "type": "verse",
+                "index": 3,
                 "lines": [
                     "I tell Him all my sorrows,",
                     "I tell Him all my joys;",
@@ -11492,13 +11506,20 @@
             },
             {
                 "type": "verse",
-                "index": 3,
+                "index": 4,
                 "lines": [
-                    "He knows that I am longing,Some weary soul to win;       And so He bids me go and speak,The loving word for Him;       He bids me tell His wondrous love, And why He came to die;       And so we work together, my Lord and I."
+                    "He knows that I am longing",
+                    "Some weary soul to win;",
+                    "And so He bids me go and speak",
+                    "The loving word for Him;",
+                    "He bids me tell His wondrous love,",
+                    "And why He came to die;",
+                    "And so we work together,",
+                    "My Lord and I."
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "162",
