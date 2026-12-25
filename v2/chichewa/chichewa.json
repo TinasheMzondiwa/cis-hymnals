@@ -2530,6 +2530,36 @@
         "type": "verse",
         "index": 2,
         "lines": [
+          "Pondiphimba ine mdima, Ndipumula mwa Iyeyo,",
+          "M’namondwe ndi m’mphepo zonse, Ndithawira kwa Iyeyo."
+        ]
+      },
+      {
+        "type": "refrain",
+        "lines": [
+          "Ndaima pa Khristu Thanthwe, Nthaka yonse ndiyo mchenga,",
+          "Nthaka yonse ndiyo mchenga."
+        ]
+      },
+      {
+        "type": "verse",
+        "index": 3,
+        "lines": [
+          "Pangano lake ndi mwazi, Zinditchinjiriza ine,",
+          "Ndikalepheratu pena, Ndidzakhalatu mwa Iye."
+        ]
+      },
+      {
+        "type": "refrain",
+        "lines": [
+          "Ndaima pa Khristu Thanthwe, Nthaka yonse ndiyo mchenga,",
+          "Nthaka yonse ndiyo mchenga."
+        ]
+      },
+      {
+        "type": "verse",
+        "index": 4,
+        "lines": [
           "Pamene Iye adzadza, Ndidzapezeke mwa Iye,",
           "Ndiri m’chilungamo chake, Wopanda naye chifukwa."
         ]
@@ -2542,7 +2572,7 @@
         ]
       }
     ],
-    "revision": 1
+    "revision": 2
   },
   {
     "index": "040",
