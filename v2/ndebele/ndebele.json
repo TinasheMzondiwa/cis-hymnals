@@ -1664,7 +1664,7 @@
                 "type": "verse",
                 "index": 3,
                 "lines": [
-                    "Ngi nje Nkosi, ngi za ngo nje, Ngi sempini yenhupheko",
+                    "Ngi nje Nkosi, ngi za ngi nje, Ngi sempini yenhlupheko",
                     "Ngaphakathi nangaphandle, Mvana yeNkosi ngi yeza"
                 ]
             },
@@ -1693,7 +1693,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "027",
@@ -3838,7 +3838,14 @@
                     "Ngi yakuthanda, ngoba wangithanda,",
                     "Esiphambanweni ngahlaulelwa;",
                     "Ngi yakuthanda ngoba wangifela,",
-                    "Uma ngakuthanda Jesu, ku namhla.     Ekuphileni nakuko ukufa,",
+                    "Uma ngakuthanda Jesu, ku namhla."
+                ]
+            },
+            {
+                "type": "verse",
+                "index": 3,
+                "lines": [
+                    "Ekuphileni nakuko ukufa,",
                     "uMsindisi wami ngi zomdumisa;",
                     "Ngothi ecansini lami lokufa,",
                     "Uma ngakuthanda Jesu, ku namhla."
@@ -3846,7 +3853,7 @@
             },
             {
                 "type": "verse",
-                "index": 3,
+                "index": 4,
                 "lines": [
                     "Endlini zobukosi ngi jabule,",
                     "Ngi hlal’ ezulwini ngi kudumisa;",
@@ -3855,7 +3862,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "063",
@@ -17831,7 +17838,7 @@
                 "type": "refrain",
                 "lines": [
                     "Ngembes’ impilo yakw’ emhlophe, Ngomazi Yena ngokugcwele;",
-                    "Ipmilo yam’ igcwel’ isono, Ngembes’ impilo yakw’ emhlophe."
+                    "Impilo yam’ igcwel’ isono, Ngembes’ impilo yakw’ emhlophe."
                 ]
             },
             {
@@ -17845,7 +17852,7 @@
                 "type": "refrain",
                 "lines": [
                     "Ngembes’ impilo yakw’ emhlophe, Ngomazi Yena ngokugcwele;",
-                    "Ipmilo yam’ igcwel’ isono, Ngembes’ impilo yakw’ emhlophe."
+                    "Impilo yam’ igcwel’ isono, Ngembes’ impilo yakw’ emhlophe."
                 ]
             },
             {
@@ -17859,7 +17866,7 @@
                 "type": "refrain",
                 "lines": [
                     "Ngembes’ impilo yakw’ emhlophe, Ngomazi Yena ngokugcwele;",
-                    "Ipmilo yam’ igcwel’ isono, Ngembes’ impilo yakw’ emhlophe."
+                    "Impilo yam’ igcwel’ isono, Ngembes’ impilo yakw’ emhlophe."
                 ]
             },
             {
@@ -17873,11 +17880,11 @@
                 "type": "refrain",
                 "lines": [
                     "Ngembes’ impilo yakw’ emhlophe, Ngomazi Yena ngokugcwele;",
-                    "Ipmilo yam’ igcwel’ isono, Ngembes’ impilo yakw’ emhlophe."
+                    "Impilo yam’ igcwel’ isono, Ngembes’ impilo yakw’ emhlophe."
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "295",
