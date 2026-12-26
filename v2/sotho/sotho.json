@@ -10682,14 +10682,6 @@
           "O tlatla... Alleluya, alleluya;",
           "(O tla tla) (O tla tla)",
           "O tla ka maru khalalelong ea Ntatae,",
-          "Ha re tsebe nako.",
-          "Leseli le teng ho ba batlang poloko;",
-          "’Nete eteng bukeng Ts’enolong ea Jesu,",
-          "Le bopr’feta bo supa nako ela;",
-          "Ha re tsebe nako.",
-          "Re tla rapela re khants’itse mabone;",
-          "Re le ts’ebetsong Morena A be A tle,",
-          "Re bine thabong re hlokomele ponts’o,",
           "Ha re tsebe nako."
         ]
       },
@@ -10697,11 +10689,9 @@
         "type": "verse",
         "index": 2,
         "lines": [
-          "CHORUS:",
-          "O tla tla... A re emeng re loke,",
-          "O tlatla... Alleluya, alleluya;",
-          "(O tla tla) (O tla tla)",
-          "O tla ka maru khalalelong ea Ntatae,",
+          "Leseli le teng ho ba batlang poloko;",
+          "’Nete eteng bukeng Ts’enolong ea Jesu,",
+          "Le bopr’feta bo supa nako ela;",
           "Ha re tsebe nako."
         ]
       },
@@ -10712,14 +10702,6 @@
           "O tlatla... Alleluya, alleluya;",
           "(O tla tla) (O tla tla)",
           "O tla ka maru khalalelong ea Ntatae,",
-          "Ha re tsebe nako.",
-          "Leseli le teng ho ba batlang poloko;",
-          "’Nete eteng bukeng Ts’enolong ea Jesu,",
-          "Le bopr’feta bo supa nako ela;",
-          "Ha re tsebe nako.",
-          "Re tla rapela re khants’itse mabone;",
-          "Re le ts’ebetsong Morena A be A tle,",
-          "Re bine thabong re hlokomele ponts’o,",
           "Ha re tsebe nako."
         ]
       },
@@ -10727,34 +10709,6 @@
         "type": "verse",
         "index": 3,
         "lines": [
-          "Leseli le teng ho ba batlang poloko;",
-          "’Nete eteng bukeng Ts’enolong ea Jesu,",
-          "Le bopr’feta bo supa nako ela;",
-          "Ha re tsebe nako."
-        ]
-      },
-      {
-        "type": "refrain",
-        "lines": [
-          "O tla tla... A re emeng re loke,",
-          "O tlatla... Alleluya, alleluya;",
-          "(O tla tla) (O tla tla)",
-          "O tla ka maru khalalelong ea Ntatae,",
-          "Ha re tsebe nako.",
-          "Leseli le teng ho ba batlang poloko;",
-          "’Nete eteng bukeng Ts’enolong ea Jesu,",
-          "Le bopr’feta bo supa nako ela;",
-          "Ha re tsebe nako.",
-          "Re tla rapela re khants’itse mabone;",
-          "Re le ts’ebetsong Morena A be A tle,",
-          "Re bine thabong re hlokomele ponts’o,",
-          "Ha re tsebe nako."
-        ]
-      },
-      {
-        "type": "verse",
-        "index": 4,
-        "lines": [
           "Re tla rapela re khants’itse mabone;",
           "Re le ts’ebetsong Morena A be A tle,",
           "Re bine thabong re hlokomele ponts’o,",
@@ -10768,19 +10722,11 @@
           "O tlatla... Alleluya, alleluya;",
           "(O tla tla) (O tla tla)",
           "O tla ka maru khalalelong ea Ntatae,",
-          "Ha re tsebe nako.",
-          "Leseli le teng ho ba batlang poloko;",
-          "’Nete eteng bukeng Ts’enolong ea Jesu,",
-          "Le bopr’feta bo supa nako ela;",
-          "Ha re tsebe nako.",
-          "Re tla rapela re khants’itse mabone;",
-          "Re le ts’ebetsong Morena A be A tle,",
-          "Re bine thabong re hlokomele ponts’o,",
           "Ha re tsebe nako."
         ]
       }
     ],
-    "revision": 1
+    "revision": 2
   },
   {
     "index": "181",
