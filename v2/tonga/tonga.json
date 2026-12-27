@@ -86,8 +86,8 @@
       {
         "type": "refrain",
         "lines": [
-          "Amulyango amulyango amulyango E Uli amulyango",
-          "Ulaboola ulaboola U linvwi amulyango"
+          "Amulyango … Amulyango … Amulyango, E Uli amulyango …",
+          "Ulaboola ulaboola Ulimvwi amulyango."
         ]
       },
       {
@@ -101,8 +101,8 @@
       {
         "type": "refrain",
         "lines": [
-          "Amulyango amulyango amulyango E Uli amulyango",
-          "Ulaboola ulaboola U linvwi amulyango"
+          "Amulyango … Amulyango … Amulyango, E Uli amulyango …",
+          "Ulaboola ulaboola Ulimvwi amulyango."
         ]
       },
       {
@@ -116,8 +116,8 @@
       {
         "type": "refrain",
         "lines": [
-          "Amulyango amulyango amulyango E Uli amulyango",
-          "Ulaboola ulaboola U linvwi amulyango"
+          "Amulyango … Amulyango … Amulyango, E Uli amulyango …",
+          "Ulaboola ulaboola Ulimvwi amulyango."
         ]
       },
       {
@@ -131,12 +131,12 @@
       {
         "type": "refrain",
         "lines": [
-          "Amulyango amulyango amulyango E Uli amulyango",
-          "Ulaboola ulaboola U linvwi amulyango"
+          "Amulyango … Amulyango … Amulyango, E Uli amulyango …",
+          "Ulaboola ulaboola Ulimvwi amulyango."
         ]
       }
     ],
-    "revision": 3
+    "revision": 4
   },
   {
     "index": "003",
@@ -398,7 +398,7 @@
         "index": 1,
         "lines": [
           "Naya ku bola alimwi, Kulonda lubono,",
-          "Lubono lubotu botu; Bonse bana’kwe."
+          "Lubono lubotu botu; Bonse banaakwe."
         ]
       },
       {
@@ -415,7 +415,7 @@
         "index": 2,
         "lines": [
           "U la ku londa mabwe, A mwekesya kabotu,",
-          "Mabwe onse a salala, Bonse bana’kwe."
+          "Mabwe onse a salala, Bonse banaakwe."
         ]
       },
       {
@@ -432,7 +432,7 @@
         "index": 3,
         "lines": [
           "Twana, twana, O tu yanda, Mufutuli wato,",
-          "Otu, ntu tubwe tu mweka, Tonse twana’kwe."
+          "Otu, ntu tubwe tu mweka, Tonse twanaakwe."
         ]
       },
       {
@@ -445,7 +445,7 @@
         ]
       }
     ],
-    "revision": 2
+    "revision": 3
   },
   {
     "index": "008",
@@ -995,7 +995,7 @@
         "index": 3,
         "lines": [
           "Meso angu alange, Milimo mibotu,",
-          "Akasye nzila zibi, A ka’mbo ka Jesu."
+          "Akasye nzila zibi, A kaambo ka Jesu."
         ]
       },
       {
@@ -1006,7 +1006,7 @@
         ]
       }
     ],
-    "revision": 2
+    "revision": 3
   },
   {
     "index": "017",
@@ -2656,7 +2656,7 @@
         "lines": [
           "Ku ona kwa kuumuna,",
           "Ba la ku buka a colwe,",
-          "B’ona, ta ba kwe ku yowa,",
+          "Boona, ta ba kwe ku yowa,",
           "Na ya ku ba busya Mwami."
         ]
       },
@@ -2664,14 +2664,14 @@
         "type": "verse",
         "index": 4,
         "lines": [
-          "O B’ona, ba la ku buka,",
+          "O Boona, ba la ku buka,",
           "Ya lila impeta yakwe,",
           "Ba la ku zwa Muntolongo,",
           "Ta ba kwe ku fwa alimwi."
         ]
       }
     ],
-    "revision": 2
+    "revision": 3
   },
   {
     "index": "044",
@@ -3907,7 +3907,7 @@
         "lines": [
           "Wakatazingwa mu moyo sena? Mwambile Jesu,",
           "Mwaambile Jesu",
-          "Wakatazyingwa mumoyo sena? Mwaambile Je’s alike."
+          "Wakatazyingwa mumoyo sena? Mwaambile Jesu alike."
         ]
       },
       {
@@ -3939,7 +3939,7 @@
         "lines": [
           "Ulayoowa kupenga mumoyo, Mwaambile Jesu",
           "Mwaambile Jesu",
-          "Ulayoowa kuzyiba ciboola, Mwaambile Je’alike."
+          "Ulayoowa kuzyiba ciboola, Mwaambile Jesu alike."
         ]
       },
       {
@@ -3966,7 +3966,7 @@
         ]
       }
     ],
-    "revision": 2
+    "revision": 3
   },
   {
     "index": "065",
@@ -5722,7 +5722,7 @@
         "lines": [
           "Telela ku komana, uvuna, uvuna;",
           "Ko mwaya ku komana, u vuna, u vuna",
-          "Tolaka’mbo ku masi, konse kwitala lwizi",
+          "Tola kaambo ku masi, konse kwitala lwizi",
           "Koya ookwamba Mwami, u vuna, u vuna"
         ]
       },
@@ -5757,7 +5757,7 @@
         ]
       }
     ],
-    "revision": 2
+    "revision": 3
   },
   {
     "index": "098",
@@ -6207,7 +6207,7 @@
         "index": 2,
         "lines": [
           "Mwami ujisi nguzu, Hena ulagwasya, Hena ula nguzu,",
-          "Zya kundinununa? Nda’mbile masimpe nguwaka bambulwa,",
+          "Zya kundinununa? Ndaambile masimpe nguwaka bambulwa,",
           "Ula nguzu kugusya ntambo zya mubi"
         ]
       },
@@ -6222,8 +6222,8 @@
         "type": "verse",
         "index": 3,
         "lines": [
-          "Mwami ujisi nguzu uta yo’wi, Yuma ula munyonena,",
-          "Ula kuvuna, Uta yo’wi mubi kojatisya Jesu,",
+          "Mwami ujisi nguzu uta yoowi, Yuma ula munyonena,",
+          "Ula kuvuna, Uta yoowi mubi kojatisya Jesu,",
           "Utalengauli nyonena Jesu."
         ]
       },
@@ -6235,7 +6235,7 @@
         ]
       }
     ],
-    "revision": 2
+    "revision": 3
   },
   {
     "index": "106",
@@ -7280,7 +7280,7 @@
         "index": 1,
         "lines": [
           "Izina libotu koonse, Ndizina lisalala,",
-          "Leza Mwami wakalipa mwana’kwe Uyandika."
+          "Leza Mwami wakalipa mwanaakwe Uyandika."
         ]
       },
       {
@@ -7327,7 +7327,7 @@
         ]
       }
     ],
-    "revision": 2
+    "revision": 3
   },
   {
     "index": "124",
@@ -9310,7 +9310,7 @@
         "type": "verse",
         "index": 3,
         "lines": [
-          "Utakatali kosyanga, Utapenzegwi ‘kuyo’wa;",
+          "Utakatali kosyanga, Utapenzegwi ‘kuyoowa;",
           "Sebenza utakatali, Uya kukomanisya."
         ]
       },
@@ -9322,7 +9322,7 @@
         ]
       }
     ],
-    "revision": 2
+    "revision": 3
   },
   {
     "index": "158",
@@ -14779,8 +14779,8 @@
         "lines": [
           "I Yanda nzi nkamu eyi? Ili mbuli mulweendo,",
           "Nkamu ezi ziswangana Hena kuli kupaila,",
-          "Mukubinda baingula Jes’wa Nazaleta wasika,",
-          "Mukubinda baingula Jes’wa Nazaleta wasika."
+          "Mukubinda baingula Jesu wa Nazaleta wasika,",
+          "Mukubinda baingula Jesu wa Nazaleta wasika."
         ]
       },
       {
@@ -14789,8 +14789,8 @@
         "lines": [
           "Nguni oyu walo uya kucililwa ‘bonse,",
           "Mwenzu oyu ulijisi ucita bantu bacilile,",
-          "Alimwi majwi alati Jes’wa Nazaleta wasika,",
-          "Alimwi majwi alati Jes’wa Nazaleta wasika."
+          "Alimwi majwi alati Jesu wa Nazaleta wasika,",
+          "Alimwi majwi alati Jesu wa Nazaleta wasika."
         ]
       },
       {
@@ -14799,8 +14799,8 @@
         "lines": [
           "Oyu Jesu tali nguwe oyo wakagusya kupenga,",
           "Ba lemenwe nakasika wasilika baciswa bonse,",
-          "Bofu bakomana kumvwa, Jes’wa Nazaleta wasika,",
-          "Bofu bakomana kumvwa, Jes’wa Nazaleta wasika."
+          "Bofu bakomana kumvwa, Jesu wa Nazaleta wasika,",
+          "Bofu bakomana kumvwa, Jesu wa Nazaleta wasika."
         ]
       },
       {
@@ -14809,8 +14809,8 @@
         "lines": [
           "Sunu mbuli elyo kale tulacilila mwakainda,",
           "Ulatulindila lyonse akutupa kukomana,",
-          "Atuimbe cakuseka Jes’wa Nazaleta wasika,",
-          "Atuimbe cakuseka Jes’wa Nazaleta wasika."
+          "Atuimbe cakuseka Jesu wa Nazaleta wasika,",
+          "Atuimbe cakuseka Jesu wa Nazaleta wasika."
         ]
       },
       {
@@ -14819,8 +14819,8 @@
         "lines": [
           "Balemenwe amubole mulyokezye mulinguwe,",
           "Nomwazumina kwa Taata bola mutole luse lwakwe,",
-          "Nomusunkwa bola Jes’wa Nazaleta wasika,",
-          "Nomusunkwa bola Jes’wa Nazaleta wasika."
+          "Nomusunkwa bola Jesu wa Nazaleta wasika,",
+          "Nomusunkwa bola Jesu wa Nazaleta wasika."
         ]
       },
       {
@@ -14829,12 +14829,12 @@
         "lines": [
           "Kuti mwakaka kuita aluse lupati kwakwe,",
           "Limwi uya kumukaka a mumvwe kuita kwakwe,",
-          "Ca mana ciindi mulamvwa Jes’wa Nazaleta wasika,",
-          "Ca mana ciindi mulamvwa Jes’wa Nazaleta wasika."
+          "Ca mana ciindi mulamvwa Jesu wa Nazaleta wasika,",
+          "Ca mana ciindi mulamvwa Jesu wa Nazaleta wasika."
         ]
       }
     ],
-    "revision": 2
+    "revision": 3
   },
   {
     "index": "249",
@@ -16170,13 +16170,13 @@
         "lines": [
           "Ula lekelela zibi, Aku ziluba lyonse,",
           "Ula lekelela zibi, aku ziluba lyonse,",
-          "Ula baita bantu bonse, Ula’mba Leza,",
+          "Ula baita bantu bonse, Ulaamba Leza,",
           "Ula lekelela zibi, Ula lekelela zibi,",
           "Aku ziluba lyonse, aku ziluba lyonse."
         ]
       }
     ],
-    "revision": 2
+    "revision": 3
   },
   {
     "index": "272",
@@ -17424,7 +17424,7 @@
         "type": "verse",
         "index": 1,
         "lines": [
-          "Nd’a twanza tobile, mulaka, twakumusebenzela Jesu,",
+          "Nda twanza tobile, mulaka, twakumusebenzela Jesu,",
           "Tutwi tobile twakumvwa zyamba, Kajwi kaku mwimbila."
         ]
       },
@@ -17439,7 +17439,7 @@
         "type": "verse",
         "index": 2,
         "lines": [
-          "Nd’a tutende tobile twakuenda munzila ‘ya kujulu,",
+          "Nda tutende tobile twakuenda munzila ‘ya kujulu,",
           "Twiso tobile twiya mwi Bbuku aluyando lwa Jesu"
         ]
       },
@@ -17454,7 +17454,7 @@
         "type": "verse",
         "index": 3,
         "lines": [
-          "Nd’a moyo omwe kupa Jesu a mubili kundifutula",
+          "Nda moyo omwe kupa Jesu a mubili kundifutula",
           "Andisebenzye mubumi Kuti ndikale ndili wakwe"
         ]
       },
@@ -17466,7 +17466,7 @@
         ]
       }
     ],
-    "revision": 2
+    "revision": 3
   },
   {
     "index": "293",
