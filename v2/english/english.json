@@ -958,7 +958,13 @@
                     "Lord, I believe Thou hast prepared, Unworthy though I be,",
                     "For me a blood-bought, free reward, A golden harp for me!",
                     "A golden harp for me! A golden harp for me!",
-                    "For me a blood-bought, free reward, A golden harp for me!",
+                    "For me a blood-bought, free reward, A golden harp for me!"
+                ]
+            },
+            {
+                "type": "verse",
+                "index": 6,
+                "lines": [
                     "There in a nobler, sweeter song, I’ll sing Thy power to save,",
                     "When this poor lisping, stammering tongue, Is ransomed from the grave,",
                     "Is ransomed from the grave, Is ransomed from the grave;",
@@ -966,7 +972,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "013",
