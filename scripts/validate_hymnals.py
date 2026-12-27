@@ -15,6 +15,7 @@ import sys
 
 HTML_TAG_RE = re.compile(r'<\/?(?:br|p|i|b|font|span|div|h[1-6]|em|strong)[^>]*>', re.IGNORECASE)
 REPLACEMENT_CHAR_RE = re.compile(r'[\ufffd\x00]')
+HTML_ENTITY_RE = re.compile(r'&(?:#\d+|#x[0-9a-fA-F]+|[a-zA-Z]+);')
 WORD_CHAR_RE = re.compile(r'\w')
 STRAY_DELIMITER_RE = re.compile(r'^[;:]\s+')
 
@@ -176,6 +177,8 @@ def validate_hymnal_file(file_path, result):
             result.add_error(f"{hymn_id} title contains unstripped HTML: {title}", rel_path)
         elif REPLACEMENT_CHAR_RE.search(title):
             result.add_error(f"{hymn_id} title contains invalid character (\\ufffd or null)", rel_path)
+        elif HTML_ENTITY_RE.search(title):
+            result.add_error(f"{hymn_id} title contains an HTML entity: {title}", rel_path)
 
         # Revision check (optional for legacy files unless strict)
         revision = hymn.get("revision")
@@ -223,6 +226,9 @@ def validate_hymnal_file(file_path, result):
 
                 if REPLACEMENT_CHAR_RE.search(line):
                     result.add_error(f"{line_id} contains replacement character (\\ufffd)", rel_path)
+
+                if HTML_ENTITY_RE.search(line):
+                    result.add_error(f"{line_id} contains an HTML entity: '{line[:40]}...'", rel_path)
 
 
 def get_changed_files(repo_root, base_ref="origin/main"):
