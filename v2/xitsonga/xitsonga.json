@@ -4933,11 +4933,10 @@
         ]
       },
       {
-        "type": "verse",
-        "index": 84,
+        "type": "heading",
+        "number": "84a",
         "lines": [
-          "aA HI FAMBA HI YIMBELELA",
-          "SINGING AS WE JOURNEY"
+          "A Hi Famba Hi Yimbelela"
         ]
       },
       {
@@ -4964,7 +4963,8 @@
           "Endleleni Hinkwayo, Ku Kondza Hi Ya Fika, Hi Tinhenha Ta Rito, Hi Yimba Ta Tilo."
         ]
       }
-    ]
+    ],
+    "revision": 2
   },
   {
     "index": "085",

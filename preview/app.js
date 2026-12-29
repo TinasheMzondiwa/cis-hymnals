@@ -337,6 +337,12 @@ document.addEventListener('DOMContentLoaded', () => {
             const refrainLabel = currentLanguageConfig?.refrain_label || 'CHORUS';
 
             hymn.lyrics.forEach(block => {
+                if (block.type === 'heading') {
+                    const headingText = [block.number, ...(block.lines || [])].filter(Boolean).join('. ');
+                    html += `<h2 class="font-bold text-2xl text-gray-900 pt-6 border-t border-gray-100">${headingText}</h2>`;
+                    return;
+                }
+
                 const isRefrain = block.type === 'refrain';
                 const labelText = isRefrain ? refrainLabel : `VERSE ${block.index}`;
 

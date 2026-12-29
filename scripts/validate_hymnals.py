@@ -198,8 +198,16 @@ def validate_hymnal_file(file_path, result):
                 continue
 
             stype = stanza.get("type")
-            if stype not in ("verse", "refrain"):
-                result.add_error(f"{stanza_id} has invalid type '{stype}' (expected 'verse' or 'refrain')", rel_path)
+            if stype not in ("verse", "refrain", "heading"):
+                result.add_error(f"{stanza_id} has invalid type '{stype}' (expected 'verse', 'refrain' or 'heading')", rel_path)
+
+            # A heading starts a second hymn on the same page (e.g. 84a); verses after it count from 1.
+            if stype == "heading":
+                part_number = stanza.get("number")
+                if not isinstance(part_number, str) or not part_number.strip():
+                    result.add_error(f"{stanza_id} heading must have a non-empty string 'number' (e.g. '84a')", rel_path)
+                if "index" in stanza:
+                    result.add_error(f"{stanza_id} heading must not have an 'index'", rel_path)
 
             lines = stanza.get("lines")
             if not isinstance(lines, list) or len(lines) == 0:

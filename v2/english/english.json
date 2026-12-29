@@ -6025,8 +6025,15 @@
                 ]
             },
             {
+                "type": "heading",
+                "number": "84a",
+                "lines": [
+                    "Singing As We Journey"
+                ]
+            },
+            {
                 "type": "verse",
-                "index": 2,
+                "index": 1,
                 "lines": [
                     "We are children of a King,",
                     "Heav’nly King, Heav’nly King;",
@@ -6040,7 +6047,7 @@
             },
             {
                 "type": "verse",
-                "index": 3,
+                "index": 2,
                 "lines": [
                     "We are traveling to our home,",
                     "Blessed home, Blessed home;",
@@ -6054,7 +6061,7 @@
             },
             {
                 "type": "verse",
-                "index": 4,
+                "index": 3,
                 "lines": [
                     "Full of joy we onward go,",
                     "Heav’nward go, Heav’nward go,",
@@ -6067,7 +6074,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "085",
