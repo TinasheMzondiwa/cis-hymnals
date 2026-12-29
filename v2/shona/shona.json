@@ -6016,8 +6016,15 @@
                 ]
             },
             {
+                "type": "heading",
+                "number": "84a",
+                "lines": [
+                    "Tinoimba Tiri Kufamba"
+                ]
+            },
+            {
                 "type": "verse",
-                "index": 2,
+                "index": 1,
                 "lines": [
                     "Tiri vana vaMambo, vaMambo, vaMambo,",
                     "Tiri vana vaMambo, toimba parwendo,",
@@ -6027,7 +6034,7 @@
             },
             {
                 "type": "verse",
-                "index": 3,
+                "index": 2,
                 "lines": [
                     "Tinoenda kumusha, kumusha, kumusha,",
                     "Tinoenda kumusha, toimba parwendo,",
@@ -6037,7 +6044,7 @@
             },
             {
                 "type": "verse",
-                "index": 4,
+                "index": 3,
                 "lines": [
                     "Ngerufaro toenda, toenda, toenda,",
                     "Ngerufaro toenda, toimba parwendo,",
@@ -6046,7 +6053,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "085",

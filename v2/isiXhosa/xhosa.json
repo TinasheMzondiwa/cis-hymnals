@@ -5239,8 +5239,15 @@
                 ]
             },
             {
+                "type": "heading",
+                "number": "84a",
+                "lines": [
+                    "Sihlabela Sihamba"
+                ]
+            },
+            {
                 "type": "verse",
-                "index": 3,
+                "index": 1,
                 "lines": [
                     "Singabantu be-Nkosi, be-Nkosi, be-Nkosi,",
                     "Singabantu be-Nkosi, Siculel’ i-Nkosi.",
@@ -5250,7 +5257,7 @@
             },
             {
                 "type": "verse",
-                "index": 4,
+                "index": 2,
                 "lines": [
                     "Yizani siy’ ekhaya, Ekhaya, ekhaya,",
                     "Yizani siy’ ekhaya, Kubo ngaphesheya.",
@@ -5260,7 +5267,7 @@
             },
             {
                 "type": "verse",
-                "index": 5,
+                "index": 3,
                 "lines": [
                     "Ngokuvuya sovuma, Sovuma, sovuma,",
                     "Ngokuvuya sovuma, sihambe sithetha.",
@@ -5269,7 +5276,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "085",

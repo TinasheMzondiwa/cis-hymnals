@@ -5324,8 +5324,15 @@
                 ]
             },
             {
+                "type": "heading",
+                "number": "84a",
+                "lines": [
+                    "Ingoma Yokuvuselela (Rally Song)"
+                ]
+            },
+            {
                 "type": "verse",
-                "index": 2,
+                "index": 1,
                 "lines": [
                     "Si ngabantu beNkosi, beNkosi, beNkosi,",
                     "Si ngabantu beNkosi, Si culel’ iNkosi.",
@@ -5335,7 +5342,7 @@
             },
             {
                 "type": "verse",
-                "index": 3,
+                "index": 2,
                 "lines": [
                     "Wozani si y’ekhaya, Ekhaya, ekhaya,",
                     "Wozani si y’ekhaya, khubo le phesheya.",
@@ -5345,7 +5352,7 @@
             },
             {
                 "type": "verse",
-                "index": 4,
+                "index": 3,
                 "lines": [
                     "Ngokuthaba sovuma, Sovuma, sovuma,",
                     "Ngokuthaba sovuma, ‘Sihambi khuluma.",
@@ -5354,7 +5361,7 @@
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "085",

@@ -6329,8 +6329,15 @@
         ]
       },
       {
+        "type": "heading",
+        "number": "84a",
+        "lines": [
+          "Koša Ya Tsošološo"
+        ]
+      },
+      {
         "type": "verse",
-        "index": 2,
+        "index": 1,
         "lines": [
           "Re batho ba Morena",
           "Morena, Morena",
@@ -6343,7 +6350,7 @@
       },
       {
         "type": "verse",
-        "index": 3,
+        "index": 2,
         "lines": [
           "E tlang re ye Gae",
           "Legaeng, Legaeng",
@@ -6357,7 +6364,7 @@
       },
       {
         "type": "verse",
-        "index": 4,
+        "index": 3,
         "lines": [
           "Ka lethabo re toge",
           "re toge, re toge",
@@ -6369,7 +6376,8 @@
           "Kwa Jerusalema"
         ]
       }
-    ]
+    ],
+    "revision": 2
   },
   {
     "index": "085",
