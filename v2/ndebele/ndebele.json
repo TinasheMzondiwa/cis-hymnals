@@ -16,16 +16,16 @@
                 "type": "refrain",
                 "lines": [
                     "Vuthel’ icilongo, mlindi",
-                    "iNkos’ ithi; Vuthela…",
+                    "iNkos’ ithi: Vuthela…",
                     "Li vuthele futhi-futhi;",
-                    "Bonke bangasindiswa"
+                    "Bonke ba ngasindiswa"
                 ]
             },
             {
                 "type": "verse",
                 "index": 2,
                 "lines": [
-                    "Li khalis’ eziqogweni, Endaweni ngendawo;",
+                    "Li khalis’ eziqongweni, Endaweni ngendawo;",
                     "Ba solwandle memezani: Indaba yokuphila."
                 ]
             },
@@ -33,16 +33,16 @@
                 "type": "refrain",
                 "lines": [
                     "Vuthel’ icilongo, mlindi",
-                    "iNkos’ ithi; Vuthela…",
+                    "iNkos’ ithi: Vuthela…",
                     "Li vuthele futhi-futhi;",
-                    "Bonke bangasindiswa"
+                    "Bonke ba ngasindiswa"
                 ]
             },
             {
                 "type": "verse",
                 "index": 3,
                 "lines": [
-                    "Yimemeze endleleni, Yith’ “Into zilungile;”",
+                    "Yimemeze endleleni, Yith’ “Into zi lungile;”",
                     "Ku semnyama emhlabeni, uBab’ u silindile."
                 ]
             },
@@ -50,9 +50,9 @@
                 "type": "refrain",
                 "lines": [
                     "Vuthel’ icilongo, mlindi",
-                    "iNkos’ ithi; Vuthela…",
+                    "iNkos’ ithi: Vuthela…",
                     "Li vuthele futhi-futhi;",
-                    "Bonke bangasindiswa"
+                    "Bonke ba ngasindiswa"
                 ]
             },
             {
@@ -60,20 +60,20 @@
                 "index": 4,
                 "lines": [
                     "Batshele abasindwayo, uJes’ u yabanxusa.",
-                    "U yasho kwabamdingayo: “Wozani niphiliswe.”"
+                    "U yasho kwabamdingayo: “Wozani ni philiswe.”"
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
                     "Vuthel’ icilongo, mlindi",
-                    "iNkos’ ithi; Vuthela…",
+                    "iNkos’ ithi: Vuthela…",
                     "Li vuthele futhi-futhi;",
-                    "Bonke bangasindiswa"
+                    "Bonke ba ngasindiswa"
                 ]
             }
         ],
-        "revision": 2
+        "revision": 3
     },
     {
         "index": "002",
@@ -84,64 +84,64 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "Inkos’ ifikil’ emnyango, Eyathwal’ isiphambano;",
-                    "Manjeabalungileyo, Ba zobutwayiYo."
+                    "INkos’ ifikil’ emnyango, Eya thwal’ isiphambano;",
+                    "Manje abalungileyo, Ba zobuthwa yiYo."
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Emnyango... Emnyango...  Inkosiifikil’ emnyango;",
-                    "Iyeza… yon’ iyeza… I sifikileemnyango."
+                    "Emnyango… Emnyango… INkosi ifikil’ emnyango;",
+                    "Iyeza… yon’ iyeza… I sifikile emnyango."
                 ]
             },
             {
                 "type": "verse",
                 "index": 2,
                 "lines": [
-                    "Iz’bonisoyonk’ im’nyaka, Zithi: sewukhonalapha;",
-                    "Si zobonamasinyane, Ohleziphakade"
+                    "Iz’boniso yonk’ im’nyaka, Zi thi: sewukhona lapha;",
+                    "Si zobona masinyane, Ohlezi phakade."
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Emnyango... Emnyango...  Inkosiifikil’ emnyango;",
-                    "Iyeza… yon’ iyeza… I sifikileemnyango."
+                    "Emnyango… Emnyango… INkosi ifikil’ emnyango;",
+                    "Iyeza… yon’ iyeza… I sifikile emnyango."
                 ]
             },
             {
                 "type": "verse",
                 "index": 3,
                 "lines": [
-                    "Qaphelaniemhlabeni, Inhluphekoazipheli;",
-                    "Ku zofikauMsindisi, AfeuMkhohlisi."
+                    "Qaphelani emhlabeni, Inhlupheko azipheli;",
+                    "Ku zofika uMsindisi, Afe uMkhohlisi."
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Emnyango... Emnyango...  Inkosiifikil’ emnyango;",
-                    "Iyeza… yon’ iyeza… I sifikileemnyango."
+                    "Emnyango… Emnyango… INkosi ifikil’ emnyango;",
+                    "Iyeza… yon’ iyeza… I sifikile emnyango."
                 ]
             },
             {
                 "type": "verse",
                 "index": 4,
                 "lines": [
-                    "Khonaezwenielisha, Si zohlalasingabasha;",
-                    "Abafayobangabhubhi, Kubenaphakade."
+                    "Khona ezweni elisha, Si zohlala si ngabasha;",
+                    "Abafayo ba ngabhubhi, Kube naphakade."
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Emnyango... Emnyango...  Inkosiifikil’ emnyango;",
-                    "Iyeza… yon’ iyeza… I sifikileemnyango."
+                    "Emnyango… Emnyango… INkosi ifikil’ emnyango;",
+                    "Iyeza… yon’ iyeza… I sifikile emnyango."
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "003",
@@ -152,64 +152,64 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "Ubusobuzobukana, NoKrestuuMsindisi",
-                    "Ngizakuthab’ ukumbona uJesuong’uMfeli"
+                    "Ubuso bu zobukana, NoKrestu uMsindisi;",
+                    "Ngi zakuthab’ ukumbona uJesu ong’uMfeli."
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Ubusobuzobukana, Ngaphesheyakwomkhathi",
-                    "Ubusobuzobukana, NoJes’ ekupheleni."
+                    "Ubuso bu zobukana, Ngaphesheya kwomkhathi;",
+                    "Ubuso bu zobukana, NoJes’ ekupheleni."
                 ]
             },
             {
                 "type": "verse",
                 "index": 2,
                 "lines": [
-                    "Laphang’ bona kalufifi, Ku khon’ okusithayo;",
-                    "Ngelang’ elingeluvivi, Ngobon’ Okhazim’layo"
+                    "Lapha ng’ bona kalufifi, Ku khon’ okusithayo;",
+                    "Ngelang’ elingeluvivi, Ngobon’ Okhazim’layo."
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Ubusobuzobukana, Ngaphesheyakwomkhathi",
-                    "Ubusobuzobukana, NoJes’ ekupheleni."
+                    "Ubuso bu zobukana, Ngaphesheya kwomkhathi;",
+                    "Ubuso bu zobukana, NoJes’ ekupheleni."
                 ]
             },
             {
                 "type": "verse",
                 "index": 3,
                 "lines": [
-                    "Ngizojabul’ ukubona, Kon’ okungaziwayo;",
-                    "Konkekokhanyiswakhona, Ku phel’ okuhluphayo."
+                    "Ngi zojabul’ ukubona, Kon’ okungaziwayo;",
+                    "Konke kokhanyiswa khona, Ku phel’ okuhluphayo."
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Ubusobuzobukana, Ngaphesheyakwomkhathi",
-                    "Ubusobuzobukana, NoJes’ ekupheleni."
+                    "Ubuso bu zobukana, Ngaphesheya kwomkhathi;",
+                    "Ubuso bu zobukana, NoJes’ ekupheleni."
                 ]
             },
             {
                 "type": "verse",
                 "index": 4,
                 "lines": [
-                    "Ubusobuzobukana, NaYeuMhlengiwami;",
-                    "Ngobukananjalomina, NaY’ uMsindisiwami"
+                    "Ubuso bu zobukana, NaYe uMhlengi wami;",
+                    "Ngobukana njalo mina, NaY’ uMsindisi wami."
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "Ubusobuzobukana, Ngaphesheyakwomkhathi",
-                    "Ubusobuzobukana, NoJes’ ekupheleni."
+                    "Ubuso bu zobukana, Ngaphesheya kwomkhathi;",
+                    "Ubuso bu zobukana, NoJes’ ekupheleni."
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "004",
@@ -220,15 +220,15 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "Imnand’ indab’ endlebeniyesihambi, Esazulakudenekhaya!",
-                    "Ku seduzeabuyengodum’ uMhlengi; Masiny’ uMbus’ u fike."
+                    "Imnand’ indab’ endlebeni yesihambi, Esazula kude nekhaya!",
+                    "Ku seduze abuye ngo dum’ uMhlengi; Masiny’ uMbus’ u fike."
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "U yeza, u yeza, masinyane, U yez’ emhlabenilapha;",
-                    "Izihambizonazifumanise IkhayaloMsindisi."
+                    "U yeza, u yeza, masinyane, U yez’ emhlabeni lapha;",
+                    "Izihambi zona zi fumanise Ikhaya loMsindisi."
                 ]
             },
             {
@@ -242,42 +242,42 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "U yeza, u yeza, masinyane, U yez’ emhlabenilapha;",
-                    "Izihambizonazifumanise IkhayaloMsindisi."
+                    "U yeza, u yeza, masinyane, U yez’ emhlabeni lapha;",
+                    "Izihambi zona zi fumanise Ikhaya loMsindisi."
                 ]
             },
             {
                 "type": "verse",
                 "index": 3,
                 "lines": [
-                    "Kwelisha ilizwe si zohlanganiswa;   Si hub’ ingoma yobukhosi",
-                    "Nabavela eNyakatho ba zokuza,  Ba khonz’ iNkosi yamakhosi."
+                    "Kwelisha ilizwe si zohlanganiswa; Si hub’ ingoma yobukhosi",
+                    "Nabavela eNyakatho ba zokuza, Ba khonz’ iNkosi yamakhosi."
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "U yeza, u yeza, masinyane, U yez’ emhlabenilapha;",
-                    "Izihambizonazifumanise IkhayaloMsindisi."
+                    "U yeza, u yeza, masinyane, U yez’ emhlabeni lapha;",
+                    "Izihambi zona zi fumanise Ikhaya loMsindisi."
                 ]
             },
             {
                 "type": "verse",
                 "index": 4,
                 "lines": [
-                    "Haleluya, amen! Haleluya futhi; Ngokwethembeka sobakhona.",
+                    "Haleluya, amen! Haleluya futhi: Ngokwethembeka sobakhona.",
                     "Lindani, thembani, kube isikhathi; Umqhele sesowufumana."
                 ]
             },
             {
                 "type": "refrain",
                 "lines": [
-                    "U yeza, u yeza, masinyane, U yez’ emhlabenilapha;",
-                    "Izihambizonazifumanise IkhayaloMsindisi."
+                    "U yeza, u yeza, masinyane, U yez’ emhlabeni lapha;",
+                    "Izihambi zona zi fumanise Ikhaya loMsindisi."
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "005",
