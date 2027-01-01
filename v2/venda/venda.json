@@ -70,7 +70,7 @@
     {
         "index": "002",
         "number": 2,
-        "title": "Murena U A ḓa",
+        "title": "Murena U A Ḓa",
         "lyrics": [
             {
                 "type": "verse",
@@ -92,7 +92,7 @@
                 "index": 2,
                 "lines": [
                     "Zwithu zwoṱhe zwi sumbedza, u ḓa ha Yesu hu tsini;",
-                    "Ri ḓo vhona madautsha, a ḓuvha ḽihulu"
+                    "Ri ḓo vhona maḓautsha, a ḓuvha ḽihulu"
                 ]
             },
             {
@@ -138,7 +138,7 @@
     {
         "index": "003",
         "number": 3,
-        "title": "U vhonana Zwifhaṱuwo",
+        "title": "U Vhonana Zwifhaṱuwo",
         "lyrics": [
             {
                 "type": "verse",
@@ -206,7 +206,7 @@
     {
         "index": "004",
         "number": 4,
-        "title": "U a ḓa",
+        "title": "U A Ḓa",
         "lyrics": [
             {
                 "type": "verse",
@@ -281,7 +281,7 @@
                 "index": 1,
                 "lines": [
                     "Hu tshee kule naa hayani? Ndi vhudzisa Muṋe wanga,",
-                    "A ri ’vhusiku ho fhela, hu ḓa madautsha",
+                    "A ri ’vhusiku ho fhela, hu ḓa maḓautsha",
                     "Zwino u songo tsha lila, konḓelela ,ḓa ri ṱuwe,",
                     "Ro swika zwino tshedzani, tshe tshi sa fheliho."
                 ]
@@ -458,7 +458,7 @@
     {
         "index": "008",
         "number": 8,
-        "title": "Phalaphala I tshi Lila",
+        "title": "Phalaphala I Tshi Lila",
         "lyrics": [
             {
                 "type": "verse",
@@ -474,7 +474,7 @@
                 "type": "refrain",
                 "lines": [
                     "Vha tshi ḓo vhidzwa ṱaḓulu, Vha tshi ḓo vhidzwa ṱaḓulu",
-                    "Vha tshi ḓo vhidzwa tatulu vha vhidzwa ṱaḓulu ndi ḓo vha hone."
+                    "Vha tshi ḓo vhidzwa ṱaḓulu vha vhidzwa ṱaḓulu ndi ḓo vha hone."
                 ]
             },
             {
@@ -491,7 +491,7 @@
                 "type": "refrain",
                 "lines": [
                     "Vha tshi ḓo vhidzwa ṱaḓulu, Vha tshi ḓo vhidzwa ṱaḓulu",
-                    "Vha tshi ḓo vhidzwa tatulu vha vhidzwa ṱaḓulu ndi ḓo vha hone."
+                    "Vha tshi ḓo vhidzwa ṱaḓulu vha vhidzwa ṱaḓulu ndi ḓo vha hone."
                 ]
             },
             {
@@ -508,7 +508,7 @@
                 "type": "refrain",
                 "lines": [
                     "Vha tshi ḓo vhidzwa ṱaḓulu, Vha tshi ḓo vhidzwa ṱaḓulu",
-                    "Vha tshi ḓo vhidzwa tatulu vha vhidzwa ṱaḓulu ndi ḓo vha hone."
+                    "Vha tshi ḓo vhidzwa ṱaḓulu vha vhidzwa ṱaḓulu ndi ḓo vha hone."
                 ]
             }
         ],
@@ -517,7 +517,7 @@
     {
         "index": "009",
         "number": 9,
-        "title": "Yesu U A ḓa Hafhu",
+        "title": "Yesu U A Ḓa Hafhu",
         "lyrics": [
             {
                 "type": "verse",
@@ -567,7 +567,7 @@
                 "index": 4,
                 "lines": [
                     "U sinyuwa ha dzitshakha hu ri, Yesu u a ḓa hafhu;",
-                    "Ndivho yo no ḓala lwa u ḓala, Yesu u a ḓa hafhu."
+                    "Nḓivho yo no ḓala lwa u ḓala, Yesu u a ḓa hafhu."
                 ]
             },
             {
@@ -582,7 +582,7 @@
     {
         "index": "010",
         "number": 10,
-        "title": "Ri ṱangana Mulamboni",
+        "title": "Ri Ṱangana Mulamboni",
         "lyrics": [
             {
                 "type": "verse",
@@ -650,7 +650,7 @@
     {
         "index": "011",
         "number": 11,
-        "title": "Ndi ḓo U Tevhela",
+        "title": "Ndi Ḓo U Tevhela",
         "lyrics": [
             {
                 "type": "verse",
@@ -863,7 +863,7 @@
     {
         "index": "014",
         "number": 14,
-        "title": "Thetshelesa Maḽi I tshi Wa",
+        "title": "Thetshelesa Maḽi I Tshi Wa",
         "lyrics": [
             {
                 "type": "verse",
@@ -999,7 +999,7 @@
     {
         "index": "016",
         "number": 16,
-        "title": "Ndo ṱanzwa Zwanḓa",
+        "title": "Ndo Ṱanzwa Zwanḓa",
         "lyrics": [
             {
                 "type": "verse",
@@ -1200,7 +1200,7 @@
     {
         "index": "019",
         "number": 19,
-        "title": "Dzula Wo ḓilinda",
+        "title": "Dzula Wo Ḓilinda",
         "lyrics": [
             {
                 "type": "verse",
@@ -1278,7 +1278,7 @@
     {
         "index": "021",
         "number": 21,
-        "title": "Ndi ḓa Tshifhambanoni",
+        "title": "Ndi Ḓa Tshifhambanoni",
         "lyrics": [
             {
                 "type": "verse",
@@ -1465,7 +1465,7 @@
     {
         "index": "024",
         "number": 24,
-        "title": "Ndi U ṱoḓa Tshoṱhe",
+        "title": "Ndi U Ṱoḓa Tshoṱhe",
         "lyrics": [
             {
                 "type": "verse",
@@ -1548,7 +1548,7 @@
     {
         "index": "025",
         "number": 25,
-        "title": "Ndi ṋekedza Zwoṱhe Yesu",
+        "title": "Ndi Ṋekedza Zwoṱhe Yesu",
         "lyrics": [
             {
                 "type": "verse",
@@ -1616,7 +1616,7 @@
     {
         "index": "026",
         "number": 26,
-        "title": "Ndi ḓa Ndo ḓi rali Khotsi",
+        "title": "Ndi Ḓa Ndo Ḓi Rali Khotsi",
         "lyrics": [
             {
                 "type": "verse",
@@ -1647,7 +1647,7 @@
                 "index": 4,
                 "lines": [
                     "Ndi ḓa ndo ḓi rali khotsi, ndo ḓisa tshikha ya zwivhi,",
-                    "Ndi muhedana muyani, ndi a ḓa kha Iwe Nngwana."
+                    "Ndi muheḓana muyani, ndi a ḓa kha Iwe Nngwana."
                 ]
             },
             {
@@ -1755,7 +1755,7 @@
     {
         "index": "028",
         "number": 28,
-        "title": "ḓi ṋee Tshifhinga Tsha U Vha Mukhethwa.",
+        "title": "Ḓi Ṋee Tshifhinga Tsha U Vha Mukhethwa.",
         "lyrics": [
             {
                 "type": "verse",
@@ -1867,7 +1867,7 @@
     {
         "index": "030",
         "number": 30,
-        "title": "ḓuvha ḽi Kovhela Vhukovhela",
+        "title": "Ḓuvha Ḽi Kovhela Vhukovhela",
         "lyrics": [
             {
                 "type": "verse",
@@ -1935,13 +1935,13 @@
     {
         "index": "031",
         "number": 31,
-        "title": "U ḓuvha ḽa Muya Wanga",
+        "title": "U Ḓuvha Ḽa Muya Wanga",
         "lyrics": [
             {
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "U ḓuvha ḽa muya wanga, Ú tsini swiswi a ḽiho.",
+                    "U ḓuvha ḽa muya wanga, U tsini swiswi a ḽiho.",
                     "Hu sa ḓe swiswi ḽa dzumba tshifhaṱuwo Tshau Yesu."
                 ]
             },
@@ -1958,7 +1958,7 @@
                 "index": 3,
                 "lines": [
                     "Matsheloni, madekwana, dzula na nṋe U ndededze,",
-                    "Musi vhusiku ho swika, Ú sin a nṋe thi nga tshili."
+                    "Musi vhusiku ho swika, U tsini na nṋe thi nga tshili."
                 ]
             },
             {
@@ -2364,7 +2364,7 @@
     {
         "index": "039",
         "number": 39,
-        "title": "Fulufhelo ḽanga ḽo Fhaṱwa Khae",
+        "title": "Fulufhelo Ḽanga Ḽo Fhaṱwa Khae",
         "lyrics": [
             {
                 "type": "verse",
@@ -2432,7 +2432,7 @@
     {
         "index": "040",
         "number": 40,
-        "title": "Fulufhela U ḓi ṱukufhadze",
+        "title": "Fulufhela U Ḓi Ṱukufhadze",
         "lyrics": [
             {
                 "type": "verse",
@@ -2589,7 +2589,7 @@
     {
         "index": "042",
         "number": 42,
-        "title": "Ri Tshi ṱangana Na Vhahashu",
+        "title": "Ri Tshi Ṱangana Na Vhahashu",
         "lyrics": [
             {
                 "type": "verse",
@@ -2829,7 +2829,7 @@
     {
         "index": "046",
         "number": 46,
-        "title": "U Dovhe U Nyimbele ’vho",
+        "title": "U Dovhe U Nyimbele ’Vho",
         "lyrics": [
             {
                 "type": "verse",
@@ -2909,7 +2909,7 @@
                 "index": 2,
                 "lines": [
                     "Ngei midavhini yavhuḓi, ḓuvha ḽo ṱavha,",
-                    "Yesu ndi tshedza tsha hone, swiswi ḽi ḓo tuswa-vho."
+                    "Yesu ndi tshedza tsha hone, swiswi ḽi ḓo ṱuswa-vho."
                 ]
             },
             {
@@ -2961,7 +2961,7 @@
     {
         "index": "048",
         "number": 48,
-        "title": "Vhufheloni Ri ḓo Takala",
+        "title": "Vhufheloni Ri Ḓo Takala",
         "lyrics": [
             {
                 "type": "verse",
@@ -3097,7 +3097,7 @@
     {
         "index": "050",
         "number": 50,
-        "title": "Hu Na Shango Ḽa-vhuḓi",
+        "title": "Hu Na Shango Ḽa-Vhuḓi",
         "lyrics": [
             {
                 "type": "verse",
@@ -3457,7 +3457,7 @@
     {
         "index": "056",
         "number": 56,
-        "title": "Ndi A ḓa Hayani",
+        "title": "Ndi A Ḓa Hayani",
         "lyrics": [
             {
                 "type": "verse",
@@ -3599,7 +3599,7 @@
     {
         "index": "058",
         "number": 58,
-        "title": "Hu Rendwe Dzina ḽa Yesu",
+        "title": "Hu Rendwe Dzina Ḽa Yesu",
         "lyrics": [
             {
                 "type": "verse",
@@ -3749,7 +3749,7 @@
     {
         "index": "061",
         "number": 61,
-        "title": "Ndi ḓivhe Zwinzhi Nga Yesu",
+        "title": "Ndi Ḓivhe Zwinzhi Nga Yesu",
         "lyrics": [
             {
                 "type": "verse",
@@ -3865,7 +3865,7 @@
     {
         "index": "063",
         "number": 63,
-        "title": "Ndi ḓo ṱanzwiwa Hani?",
+        "title": "Ndi Ḓo Ṱanzwiwa Hani?",
         "lyrics": [
             {
                 "type": "verse",
@@ -4069,7 +4069,7 @@
     {
         "index": "066",
         "number": 66,
-        "title": "ḓuvha ḽa Dakalo",
+        "title": "Ḓuvha Ḽa Dakalo",
         "lyrics": [
             {
                 "type": "verse",
@@ -4131,7 +4131,7 @@
     {
         "index": "067",
         "number": 67,
-        "title": "Kha Vha ḓe Vha Murena",
+        "title": "Kha Vha Ḓe Vha Murena",
         "lyrics": [
             {
                 "type": "verse",
@@ -4290,7 +4290,7 @@
     {
         "index": "069",
         "number": 69,
-        "title": "Ri ḓo Awela Maḓini A Vhutshilo",
+        "title": "Ri Ḓo Awela Maḓini A Vhutshilo",
         "lyrics": [
             {
                 "type": "verse",
@@ -4343,7 +4343,7 @@
     {
         "index": "070",
         "number": 70,
-        "title": "U ḓo Kuvhanganya Dzitshakha",
+        "title": "U Ḓo Kuvhanganya Dzitshakha",
         "lyrics": [
             {
                 "type": "verse",
@@ -4426,7 +4426,7 @@
     {
         "index": "071",
         "number": 71,
-        "title": "ḽo ṅwalwa Naa Dzina ḽanga",
+        "title": "Ḽo Ṅwalwa Naa Dzina Ḽanga",
         "lyrics": [
             {
                 "type": "verse",
@@ -4651,7 +4651,7 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Ro hwala khano, ro hwala khano,",
+                    "Ro hwala khaṋo, ro hwala khaṋo,",
                     "Ri ḓo takala ro hwala mikano."
                 ]
             },
@@ -4668,7 +4668,7 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Ro hwala khano, ro hwala khano,",
+                    "Ro hwala khaṋo, ro hwala khaṋo,",
                     "Ri ḓo takala ro hwala mikano."
                 ]
             },
@@ -4685,7 +4685,7 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Ro hwala khano, ro hwala khano,",
+                    "Ro hwala khaṋo, ro hwala khaṋo,",
                     "Ri ḓo takala ro hwala mikano."
                 ]
             }
@@ -4695,7 +4695,7 @@
     {
         "index": "075",
         "number": 75,
-        "title": "Ndi Pfa Ipfi ḽa Mulisa Thavhani",
+        "title": "Ndi Pfa Ipfi Ḽa Mulisa Thavhani",
         "lyrics": [
             {
                 "type": "verse",
@@ -4804,7 +4804,7 @@
     {
         "index": "077",
         "number": 77,
-        "title": "Mafhungo A ṱaḓulu",
+        "title": "Mafhungo A Ṱaḓulu",
         "lyrics": [
             {
                 "type": "verse",
@@ -4880,7 +4880,7 @@
     {
         "index": "078",
         "number": 78,
-        "title": "ṱoḓani Vho Xelaho",
+        "title": "Ṱoḓani Vho Xelaho",
         "lyrics": [
             {
                 "type": "verse",
@@ -4952,7 +4952,7 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Khosi ya khano thetshelesa, Muthusi ndi Iwe;",
+                    "Khosi ya khaṋo thetshelesa, Muthusi ndi Iwe;",
                     "Vha rume avho vha kanaho, tshifhinga tsho fhira."
                 ]
             },
@@ -4967,7 +4967,7 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Khosi ya khano thetshelesa, Muthusi ndi Iwe;",
+                    "Khosi ya khaṋo thetshelesa, Muthusi ndi Iwe;",
                     "Vha rume avho vha kanaho, tshifhinga tsho fhira."
                 ]
             },
@@ -4982,7 +4982,7 @@
             {
                 "type": "refrain",
                 "lines": [
-                    "Khosi ya khano thetshelesa, Muthusi ndi Iwe;",
+                    "Khosi ya khaṋo thetshelesa, Muthusi ndi Iwe;",
                     "Vha rume avho vha kanaho, tshifhinga tsho fhira."
                 ]
             }
@@ -5076,7 +5076,7 @@
     {
         "index": "081",
         "number": 81,
-        "title": "Vhusiku Vha A ḓa",
+        "title": "Vhusiku Vha A Ḓa",
         "lyrics": [
             {
                 "type": "verse",
@@ -5302,7 +5302,7 @@
     {
         "index": "087",
         "number": 87,
-        "title": "Khotsi Ri ḓa Ha Iwe",
+        "title": "Khotsi Ri Ḓa Ha Iwe",
         "lyrics": [
             {
                 "type": "verse",
@@ -5427,7 +5427,7 @@
     {
         "index": "089",
         "number": 89,
-        "title": "Tshifhinga Tsha U rabela.",
+        "title": "Tshifhinga Tsha U Rabela.",
         "lyrics": [
             {
                 "type": "verse",
@@ -5465,7 +5465,7 @@
     {
         "index": "090",
         "number": 90,
-        "title": "Mushumo Wa maḓuvha Maṱanu na ḽithihi Wo Fhela",
+        "title": "Mushumo Wa Maḓuvha Maṱanu Na Ḽithihi Wo Fhela",
         "lyrics": [
             {
                 "type": "verse",
@@ -5626,14 +5626,14 @@
     {
         "index": "093",
         "number": 93,
-        "title": "ḓuvha ḽa U Awela Na Dakalo",
+        "title": "Ḓuvha Ḽa U Awela Na Dakalo",
         "lyrics": [
             {
                 "type": "verse",
                 "index": 1,
                 "lines": [
                     "1.ḓuvha ḽa u awela, ḓuvha ḽa dakalo,",
-                    "ḽi tusa maṱungu, na zwoṱhe zwi dinaho;",
+                    "ḽi ṱusa maṱungu, na zwoṱhe zwi dinaho;",
                     "Vha a mu renda nga-ḽo, na vha makoleni,",
                     "Vha tshi mu khoḓa vha ri, nd Mukhethwa-Khethwa."
                 ]
@@ -5746,7 +5746,7 @@
                 "index": 2,
                 "lines": [
                     "Ri humbela tshilidzi, nga dzina ḽau Mutshidzi,",
-                    "Ri sedze nga tshilidzi, U tuse zwivhi zwashu,",
+                    "Ri sedze nga tshilidzi, U ṱuse zwivhi zwashu,",
                     "Ri ruliwe mathupho ri awele na Iwe,",
                     "Ri ruliwe mathupho ri awele na Iwe."
                 ]
@@ -5777,14 +5777,14 @@
     {
         "index": "096",
         "number": 96,
-        "title": "Iḓa ḓuvha ḽa U Awela",
+        "title": "Iḓa Ḓuvha Ḽa U Awela",
         "lyrics": [
             {
                 "type": "verse",
                 "index": 1,
                 "lines": [
                     "1.Ro takala ṋamusi, Nga vhuawelo hashu",
-                    "Hu a ri takadzesa, Sa u ḓa ha madautsha."
+                    "Hu a ri takadzesa, Sa u ḓa ha maḓautsha."
                 ]
             },
             {
@@ -5973,7 +5973,7 @@
     {
         "index": "100",
         "number": 100,
-        "title": "Ri Na thama Khulu Yesu",
+        "title": "Ri Na Thama Khulu Yesu",
         "lyrics": [
             {
                 "type": "verse",
@@ -6317,7 +6317,7 @@
     {
         "index": "106",
         "number": 106,
-        "title": "Ri Fhaṱe Kha Tombo ḽi Tshilaho",
+        "title": "Ri Fhaṱe Kha Tombo Ḽi Tshilaho",
         "lyrics": [
             {
                 "type": "verse",
@@ -6600,7 +6600,7 @@
     {
         "index": "111",
         "number": 111,
-        "title": "A Huna muṅwe",
+        "title": "A Huna Muṅwe",
         "lyrics": [
             {
                 "type": "verse",
@@ -6808,7 +6808,7 @@
     {
         "index": "114",
         "number": 114,
-        "title": "Muṋango Wo Vulelwa nṋe",
+        "title": "Muṋango Wo Vulelwa Nṋe",
         "lyrics": [
             {
                 "type": "verse",
@@ -6876,7 +6876,7 @@
     {
         "index": "115",
         "number": 115,
-        "title": "ṋanga Khulu",
+        "title": "Ṋanga Khulu",
         "lyrics": [
             {
                 "type": "verse",
@@ -7007,7 +7007,7 @@
     {
         "index": "117",
         "number": 117,
-        "title": "Ndi A ḓa Murena",
+        "title": "Ndi A Ḓa Murena",
         "lyrics": [
             {
                 "type": "verse",
@@ -7143,7 +7143,7 @@
     {
         "index": "119",
         "number": 119,
-        "title": "Gabelo ḽi ṱanzwaho",
+        "title": "Gabelo Ḽi Ṱanzwaho",
         "lyrics": [
             {
                 "type": "verse",
@@ -7276,7 +7276,7 @@
     {
         "index": "121",
         "number": 121,
-        "title": "Ndi ḓo Imba Lufuno Lwa Yesu.",
+        "title": "Ndi Ḓo Imba Lufuno Lwa Yesu.",
         "lyrics": [
             {
                 "type": "verse",
@@ -7396,7 +7396,7 @@
     {
         "index": "123",
         "number": 123,
-        "title": "Dzina Ḽi Re ḽikhethwa",
+        "title": "Dzina Ḽi Re Ḽikhethwa",
         "lyrics": [
             {
                 "type": "verse",
@@ -7455,7 +7455,7 @@
     {
         "index": "124",
         "number": 124,
-        "title": "Nga Hu Rendwe Kristo Kha nṋe",
+        "title": "Nga Hu Rendwe Kristo Kha Nṋe",
         "lyrics": [
             {
                 "type": "verse",
@@ -7604,7 +7604,7 @@
                 "index": 3,
                 "lines": [
                     "Na vhuṱungu vhu khagala, ha u tshidzwa hanga;",
-                    "Vhu tusa u tima-tima, na u ofha hoṱhe."
+                    "Vhu ṱusa u tima-tima, na u ofha hoṱhe."
                 ]
             },
             {
@@ -7637,7 +7637,7 @@
     {
         "index": "127",
         "number": 127,
-        "title": "U A Mpfuna Na nṋe",
+        "title": "U A Mpfuna Na Nṋe",
         "lyrics": [
             {
                 "type": "verse",
@@ -8262,7 +8262,7 @@
     {
         "index": "138",
         "number": 138,
-        "title": "U ḓi-ṋekedza tshoṱhe",
+        "title": "U Ḓi-Ṋekedza Tshoṱhe",
         "lyrics": [
             {
                 "type": "verse",
@@ -8403,7 +8403,7 @@
     {
         "index": "140",
         "number": 140,
-        "title": "Ipfi ḽa Yesu",
+        "title": "Ipfi Ḽa Yesu",
         "lyrics": [
             {
                 "type": "verse",
@@ -8441,7 +8441,7 @@
     {
         "index": "141",
         "number": 141,
-        "title": "Ndi Tama U Vha Wau tshoṱhe",
+        "title": "Ndi Tama U Vha Wau Tshoṱhe",
         "lyrics": [
             {
                 "type": "verse",
@@ -8494,7 +8494,7 @@
     {
         "index": "142",
         "number": 142,
-        "title": "Zwi ḓifha Hani",
+        "title": "Zwi Ḓifha Hani",
         "lyrics": [
             {
                 "type": "verse",
@@ -8707,7 +8707,7 @@
     {
         "index": "146",
         "number": 146,
-        "title": "Vhutshilo Hau Vhu Vhe Kha nṋe",
+        "title": "Vhutshilo Hau Vhu Vhe Kha Nṋe",
         "lyrics": [
             {
                 "type": "verse",
@@ -8734,7 +8734,7 @@
                 "index": 3,
                 "lines": [
                     "Miraḓo yoṱhe yanga nga i rende Iwe,",
-                    "Nga ivhe i tendaho u shumisa nga¡’we.",
+                    "Nga ivhe i tendaho u shumisa nga’we.",
                     "Nga i ime yo khwaṱha, na kha zwi konḓaho,",
                     "I u shumele hoṱhe, i sa vhilaeli."
                 ]
@@ -8992,7 +8992,7 @@
                 "index": 3,
                 "lines": [
                     "Mavhele o no vhibva tsimuni,",
-                    "Shango ḽoṱhe ḽo lindela khano.",
+                    "Shango ḽoṱhe ḽo lindela khaṋo.",
                     "Vhashumi vho ṱahela nga Maanḓa,",
                     "Iḓani mushumo ndi muhulu."
                 ]
@@ -9031,7 +9031,7 @@
     {
         "index": "151",
         "number": 151,
-        "title": "ṋaledzi Dzi ḓo Vha Hone Naa?",
+        "title": "Ṋaledzi Dzi Ḓo Vha Hone Naa?",
         "lyrics": [
             {
                 "type": "verse",
@@ -9096,7 +9096,7 @@
     {
         "index": "152",
         "number": 152,
-        "title": "Amba Na nṋe",
+        "title": "Amba Na Nṋe",
         "lyrics": [
             {
                 "type": "verse",
@@ -9228,7 +9228,7 @@
                     "Tshedza tshi khou aluwa tsha ṅwaha wa Savhatha,",
                     "Vhoṱhe vha tshi isa ipfi, muvhuso wo no swika,",
                     "Ndo lavhelesa nga kule, hu khou penya Kanana",
-                    "Na vhuḓi ha ngei Salema, hu khou toá¸’zimela."
+                    "Na vhuḓi ha ngei Salema, hu khou tou dzimela."
                 ]
             },
             {
@@ -9257,7 +9257,7 @@
     {
         "index": "155",
         "number": 155,
-        "title": "Ndi ḓo Ya Hune Wa Nthuma",
+        "title": "Ndi Ḓo Ya Hune Wa Nthuma",
         "lyrics": [
             {
                 "type": "verse",
@@ -9381,7 +9381,7 @@
     {
         "index": "157",
         "number": 157,
-        "title": "Tshifhinga Tsha Khano Tsho Swika",
+        "title": "Tshifhinga Tsha Khaṋo Tsho Swika",
         "lyrics": [
             {
                 "type": "verse",
@@ -9395,14 +9395,14 @@
                 "type": "refrain",
                 "lines": [
                     "Vhonaha iwe mulimi, mavhele o no vhibva;",
-                    "Na khano yo no vha tsini, Masimu o no tshena."
+                    "Na khaṋo yo no vha tsini, Masimu o no tshena."
                 ]
             },
             {
                 "type": "verse",
                 "index": 2,
                 "lines": [
-                    "nwando u wa lwa vhulenda, ḓuvha ḽa vhonetshela;",
+                    "ṅwando u wa lwa vhulenda, ḓuvha ḽa vhonetshela;",
                     "Ri fhiwa na mitshelo-vho, nga Maanḓa a ṱaḓulu."
                 ]
             },
@@ -9410,7 +9410,7 @@
                 "type": "refrain",
                 "lines": [
                     "Vhonaha iwe mulimi, mavhele o no vhibva;",
-                    "Na khano yo no vha tsini, Masimu o no tshena."
+                    "Na khaṋo yo no vha tsini, Masimu o no tshena."
                 ]
             },
             {
@@ -9425,7 +9425,7 @@
                 "type": "refrain",
                 "lines": [
                     "Vhonaha iwe mulimi, mavhele o no vhibva;",
-                    "Na khano yo no vha tsini, Masimu o no tshena."
+                    "Na khaṋo yo no vha tsini, Masimu o no tshena."
                 ]
             }
         ],
@@ -9434,13 +9434,13 @@
     {
         "index": "158",
         "number": 158,
-        "title": "Khano Khulu Ya Shango Yo Lindela",
+        "title": "Khaṋo Khulu Ya Shango Yo Lindela",
         "lyrics": [
             {
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "Khano khulu ya shango yo lindela,",
+                    "Khaṋo khulu ya shango yo lindela,",
                     "Yesu u vhidza vhakaniwa vhawe.",
                     "Hu re kulesa na tsini ho vhibva,",
                     "Mukani u ḓo swika ro lindela."
@@ -9460,7 +9460,7 @@
                     "Iḽo ḓuvha ḽi sa fheli ḽi ḓo ḓa,",
                     "Miṱodzi i ḓo fhela u tshi swika,",
                     "Tshivhi tshi ri dinaho tshi ḓo fhedzwa,",
-                    "tshifhinga tshino ndi tshone tsha khano."
+                    "tshifhinga tshino ndi tshone tsha khaṋo."
                 ]
             },
             {
@@ -9493,7 +9493,7 @@
     {
         "index": "159",
         "number": 159,
-        "title": "Ndi A U ṱoḓa",
+        "title": "Ndi A U Ṱoḓa",
         "lyrics": [
             {
                 "type": "verse",
@@ -9561,7 +9561,7 @@
     {
         "index": "160",
         "number": 160,
-        "title": "nṋe Ndo Vhetshelwa Yesu",
+        "title": "Nṋe Ndo Vhetshelwa Yesu",
         "lyrics": [
             {
                 "type": "verse",
@@ -9852,7 +9852,7 @@
     {
         "index": "166",
         "number": 166,
-        "title": "Tombo ḽa Mirafho yoṱhe.",
+        "title": "Tombo Ḽa Mirafho Yoṱhe.",
         "lyrics": [
             {
                 "type": "verse",
@@ -10152,7 +10152,7 @@
     {
         "index": "172",
         "number": 172,
-        "title": "Zwi ḓo Guma Lini?",
+        "title": "Zwi Ḓo Guma Lini?",
         "lyrics": [
             {
                 "type": "verse",
@@ -10223,7 +10223,7 @@
                 "type": "verse",
                 "index": 4,
                 "lines": [
-                    "Lu no hwala tothe u sandwa na u sa sathulwa,",
+                    "Lu no hwala tshoṱhe u sandwa na u sa sathulwa,",
                     "Lu nga si mile nga vhuvhi ha shango",
                     "Lu nga si vhuye lwa fhurwa nga maṱali."
                 ]
@@ -10334,7 +10334,7 @@
     {
         "index": "176",
         "number": 176,
-        "title": "Fulufhelo ḽo Shudufhadzwaho",
+        "title": "Fulufhelo Ḽo Shudufhadzwaho",
         "lyrics": [
             {
                 "type": "verse",
@@ -10357,7 +10357,7 @@
                 "index": 3,
                 "lines": [
                     "Ipfi ḽa khuthadzo, ḽi vusaho muya,",
-                    "Ḽi tusa dzimbilaelo, Nga lufuno lwawe."
+                    "Ḽi ṱusa dzimbilaelo, Nga lufuno lwawe."
                 ]
             },
             {
@@ -10381,7 +10381,7 @@
                 "index": 1,
                 "lines": [
                     "Shangoni ḽi penyaho, Ndi muḓi wavhuḓi,",
-                    "U sa ḓo tahala-ho, A hu na vhusiku."
+                    "U sa ḓo ṱahala-ho, A hu na vhusiku."
                 ]
             },
             {
@@ -10521,7 +10521,7 @@
     {
         "index": "179",
         "number": 179,
-        "title": "Naa Wo Mu Lindela Yesu Musi A Tshi ḓa",
+        "title": "Naa Wo Mu Lindela Yesu Musi A Tshi Ḓa",
         "lyrics": [
             {
                 "type": "verse",
@@ -10597,7 +10597,7 @@
     {
         "index": "180",
         "number": 180,
-        "title": "A Ri ḓivhi Tshifhinga",
+        "title": "A Ri Ḓivhi Tshifhinga",
         "lyrics": [
             {
                 "type": "verse",
@@ -10721,7 +10721,7 @@
     {
         "index": "182",
         "number": 182,
-        "title": "Mutsho (ḓuvha) Muhulu Wo No Sendela",
+        "title": "Mutsho (Ḓuvha) Muhulu Wo No Sendela",
         "lyrics": [
             {
                 "type": "verse",
@@ -10790,7 +10790,7 @@
     {
         "index": "183",
         "number": 183,
-        "title": "Khwaṱhisa U Swika Ndi Tshi ḓa",
+        "title": "Khwaṱhisa U Swika Ndi Tshi Ḓa",
         "lyrics": [
             {
                 "type": "verse",
@@ -10922,7 +10922,7 @@
     {
         "index": "186",
         "number": 186,
-        "title": "Khotsi Ro ṱangana",
+        "title": "Khotsi Ro Ṱangana",
         "lyrics": [
             {
                 "type": "verse",
@@ -11103,7 +11103,7 @@
     {
         "index": "190",
         "number": 190,
-        "title": "Dzina ḽa Vhuḓi",
+        "title": "Dzina Ḽa Vhuḓi",
         "lyrics": [
             {
                 "type": "verse",
@@ -11171,7 +11171,7 @@
     {
         "index": "191",
         "number": 191,
-        "title": "Fulufhelo ḽikhethwa",
+        "title": "Fulufhelo Ḽikhethwa",
         "lyrics": [
             {
                 "type": "verse",
@@ -11224,7 +11224,7 @@
     {
         "index": "192",
         "number": 192,
-        "title": "Thendo Dzinani ḽawe",
+        "title": "Thendo Dzinani Ḽawe",
         "lyrics": [
             {
                 "type": "verse",
@@ -11549,7 +11549,7 @@
     {
         "index": "197",
         "number": 197,
-        "title": "A Hu Nga Vhi Na Govha ḽa Swiswi",
+        "title": "A Hu Nga Vhi Na Govha Ḽa Swiswi",
         "lyrics": [
             {
                 "type": "verse",
@@ -11586,7 +11586,7 @@
                 "index": 3,
                 "lines": [
                     "Miṱodzi a i tsha ḓo vha hone, Zwililo a zwi tsha ḓo vha hone;",
-                    "I ḓo vha khano khulu ya thendo, Vhawe vha this ḓo ṱuwa."
+                    "I ḓo vha khaṋo khulu ya thendo, Vhawe vha this ḓo ṱuwa."
                 ]
             },
             {
@@ -11915,7 +11915,7 @@
     {
         "index": "203",
         "number": 203,
-        "title": "Mufhumudzi O ḓa",
+        "title": "Mufhumudzi O Ḓa",
         "lyrics": [
             {
                 "type": "verse",
@@ -11941,7 +11941,7 @@
                 "index": 2,
                 "lines": [
                     "Vhusiku ho fhira, ho ḓa matsheloni;",
-                    "Ha tuswa tshililo, na khombo dza fhano,",
+                    "Ha ṱuswa tshililo, na khombo dza fhano,",
                     "Musi ḓuvha ḽo kovhela dzithavhani,",
                     "Mufhumudzi o ḓa!"
                 ]
@@ -11962,7 +11962,7 @@
                     "Lufuno lukhethwa!",
                     "Ndi bule hani tshimangadzo kha vhathu,",
                     "nṋe ṅwana wa mutshinyi nda ḓi penyiswa nga tshilidzi tshawe!",
-                    "Mufhumudzi oda!"
+                    "Mufhumudzi o ḓa!"
                 ]
             },
             {
@@ -11999,7 +11999,7 @@
     {
         "index": "204",
         "number": 204,
-        "title": "U A ṱanganedzwa! Mutendeleki, U A ṱanganedzwa!",
+        "title": "U A Ṱanganedzwa! Mutendeleki, U A Ṱanganedzwa!",
         "lyrics": [
             {
                 "type": "verse",
@@ -12112,7 +12112,7 @@
     {
         "index": "205",
         "number": 205,
-        "title": "Musi Yesu A Kha ḓi U Hevhedza",
+        "title": "Musi Yesu A Kha Ḓi U Hevhedza",
         "lyrics": [
             {
                 "type": "verse",
@@ -12188,7 +12188,7 @@
     {
         "index": "207",
         "number": 207,
-        "title": "Ri ṱutshela Zwa Shangoni",
+        "title": "Ri Ṱutshela Zwa Shangoni",
         "lyrics": [
             {
                 "type": "verse",
@@ -12358,7 +12358,7 @@
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "Kristo o tadzwa mbilu, Mutshidzi u a mangadza,",
+                    "Kristo o ṱanzwa mbilu, Mutshidzi u a mangadza,",
                     "Ro tshidzwa nga mutengo, Mutshidzi u a mangadza."
                 ]
             },
@@ -13004,7 +13004,7 @@
                 "index": 3,
                 "lines": [
                     "Ndo no swika Yorodane,",
-                    "tusa U ofha hanga,",
+                    "ṱusa U ofha hanga,",
                     "Mpheletshedze ndi awela,",
                     "I vha Mutshidzi wanga.",
                     "U Mutshidzi ... U Mutshidzi ...",
@@ -13017,7 +13017,7 @@
     {
         "index": "220",
         "number": 220,
-        "title": "Shango ḽi Re Haya Hashu",
+        "title": "Shango Ḽi Re Haya Hashu",
         "lyrics": [
             {
                 "type": "verse",
@@ -13184,7 +13184,7 @@
     {
         "index": "223",
         "number": 223,
-        "title": "Ndi Mu Tevhela Nḓilani yoṱhe",
+        "title": "Ndi Mu Tevhela Nḓilani Yoṱhe",
         "lyrics": [
             {
                 "type": "verse",
@@ -13287,7 +13287,7 @@
     {
         "index": "224",
         "number": 224,
-        "title": "ḓenzhe Kha ḽi Duge",
+        "title": "Ḓenzhe Kha Ḽi Duge",
         "lyrics": [
             {
                 "type": "verse",
@@ -13639,7 +13639,7 @@
     {
         "index": "230",
         "number": 230,
-        "title": "Ndi nṋe Nḓila",
+        "title": "Ndi Nṋe Nḓila",
         "lyrics": [
             {
                 "type": "verse",
@@ -13959,7 +13959,7 @@
     {
         "index": "235",
         "number": 235,
-        "title": "ḓuvha ḽa Vhuawelo Vhukhethwa",
+        "title": "Ḓuvha Ḽa Vhuawelo Vhukhethwa",
         "lyrics": [
             {
                 "type": "verse",
@@ -14358,7 +14358,7 @@
                 "type": "verse",
                 "index": 5,
                 "lines": [
-                    "nwando wo no Mu nukadza, O londela u vulelwa;",
+                    "ṅwando wo no Mu nukadza, O londela u vulelwa;",
                     "Vuwa u vule muṋango; Murena a si tsha lenga."
                 ]
             },
@@ -14367,7 +14367,7 @@
                 "index": 6,
                 "lines": [
                     "Mu ṱanganedze Mueni; Dzula nae wo takala,",
-                    "Nga vhukonani vhukuma, Ni le ndiloni nthihi."
+                    "Nga vhukonani vhukuma, Ni ḽe ndiloni nthihi."
                 ]
             }
         ],
@@ -14376,7 +14376,7 @@
     {
         "index": "241",
         "number": 241,
-        "title": "Shango ḽa Beula",
+        "title": "Shango Ḽa Beula",
         "lyrics": [
             {
                 "type": "verse",
@@ -14783,7 +14783,7 @@
     {
         "index": "247",
         "number": 247,
-        "title": "Lidza Tsimbi Dza ṱaḓulu",
+        "title": "Lidza Tsimbi Dza Ṱaḓulu",
         "lyrics": [
             {
                 "type": "verse",
@@ -14916,7 +14916,7 @@
     {
         "index": "249",
         "number": 249,
-        "title": "Dzo Vhuyaho Ndi Fuṱahe ṱahe",
+        "title": "Dzo Vhuyaho Ndi Fuṱahe Ṱahe",
         "lyrics": [
             {
                 "type": "verse",
@@ -15050,7 +15050,7 @@
                 "index": 1,
                 "lines": [
                     "U lila na Maṱodzi zwi kundwa u ntshidza,",
-                    "Zwi nga si tuse nyofho, zwi nga si ṱanzwe zwivhi.",
+                    "Zwi nga si ṱuse nyofho, zwi nga si ṱanzwe zwivhi.",
                     "Zwi nga si ḓo nthusa."
                 ]
             },
@@ -15213,7 +15213,7 @@
     {
         "index": "254",
         "number": 254,
-        "title": "Rendani Dzina ḽa Yehova",
+        "title": "Rendani Dzina Ḽa Yehova",
         "lyrics": [
             {
                 "type": "verse",
@@ -15248,7 +15248,7 @@
     {
         "index": "255",
         "number": 255,
-        "title": "Ndi ṱoḓa Iwe Yesu",
+        "title": "Ndi Ṱoḓa Iwe Yesu",
         "lyrics": [
             {
                 "type": "verse",
@@ -15388,7 +15388,7 @@
                 "type": "verse",
                 "index": 3,
                 "lines": [
-                    "Ri hangwele vhuvhi hashu, u tuse vhutshinyi hashu.",
+                    "Ri hangwele vhuvhi hashu, u ṱuse vhutshinyi hashu.",
                     "Ri thuse nga Murwa wau, ri vhulunge-vho mulayo"
                 ]
             }
@@ -15398,7 +15398,7 @@
     {
         "index": "259",
         "number": 259,
-        "title": "Ri ḓo ṱangana Seli Ha Mulambo Naa?",
+        "title": "Ri Ḓo Ṱangana Seli Ha Mulambo Naa?",
         "lyrics": [
             {
                 "type": "verse",
@@ -15466,7 +15466,7 @@
     {
         "index": "260",
         "number": 260,
-        "title": "Ndi ḓo Fhira Govhani ḽa Kanana",
+        "title": "Ndi Ḓo Fhira Govhani Ḽa Kanana",
         "lyrics": [
             {
                 "type": "verse",
@@ -15525,7 +15525,7 @@
     {
         "index": "261",
         "number": 261,
-        "title": "Govha ḽavhuḓi ḽa Edeni",
+        "title": "Govha Ḽavhuḓi Ḽa Edeni",
         "lyrics": [
             {
                 "type": "verse",
@@ -15605,7 +15605,7 @@
                 "type": "verse",
                 "index": 2,
                 "lines": [
-                    "Ndi vhofholola mbava, muthu a tongaho!",
+                    "Ndi vhofholola mbava, muthu a ṱongaho!",
                     "Kana Yesu Mutshidzi, hu sandwa ufhio"
                 ]
             },
@@ -15667,7 +15667,7 @@
     {
         "index": "263",
         "number": 263,
-        "title": "ḓisani Tshafumi tshoṱhe",
+        "title": "Ḓisani Tshafumi Tshoṱhe",
         "lyrics": [
             {
                 "type": "verse",
@@ -15750,7 +15750,7 @@
     {
         "index": "264",
         "number": 264,
-        "title": "Iḽi ḓuvha ḽikhethwa, Vhuawelo Ha Yehova",
+        "title": "Iḽi Ḓuvha Ḽikhethwa, Vhuawelo Ha Yehova",
         "lyrics": [
             {
                 "type": "verse",
@@ -15881,7 +15881,7 @@
     {
         "index": "266",
         "number": 266,
-        "title": "Yesu Ndi ḓo U Tevhela",
+        "title": "Yesu Ndi Ḓo U Tevhela",
         "lyrics": [
             {
                 "type": "verse",
@@ -16011,7 +16011,7 @@
     {
         "index": "268",
         "number": 268,
-        "title": "Khosi, ḓumbu Ndi ḽihulu",
+        "title": "Khosi, Ḓumbu Ndi Ḽihulu",
         "lyrics": [
             {
                 "type": "verse",
@@ -16102,7 +16102,7 @@
                 "type": "verse",
                 "index": 2,
                 "lines": [
-                    "Mutshidzi a mangadzaho ndi Yesu, U tusa muhwalo wanga,",
+                    "Mutshidzi a mangadzaho ndi Yesu, U ṱusa muhwalo wanga,",
                     "U nnyimisa ndi si tsha wa hafhu, A dovha a mpha Maanḓa."
                 ]
             },
@@ -16169,7 +16169,7 @@
                 "type": "verse",
                 "index": 2,
                 "lines": [
-                    "Ú a takadza, a vha a ri ṱuṱuwedzaho",
+                    "U a takadza, a vha a ri ṱuṱuwedzaho",
                     "Mueni u ḓo thikha mbiluni mbuya."
                 ]
             },
@@ -16328,7 +16328,7 @@
     {
         "index": "273",
         "number": 273,
-        "title": "ḓi-tike Nga Zwanḓa Zwawe",
+        "title": "Ḓi-Tike Nga Zwanḓa Zwawe",
         "lyrics": [
             {
                 "type": "verse",
@@ -16562,7 +16562,7 @@
     {
         "index": "276",
         "number": 276,
-        "title": "O Vha A Tshi ṱoḓa nṋe",
+        "title": "O Vha A Tshi Ṱoḓa Nṋe",
         "lyrics": [
             {
                 "type": "verse",
@@ -16751,7 +16751,7 @@
     {
         "index": "279",
         "number": 279,
-        "title": "Iḓani Kha nṋe",
+        "title": "Iḓani Kha Nṋe",
         "lyrics": [
             {
                 "type": "verse",
@@ -16770,8 +16770,8 @@
                     "(Iḓani nangwe no neta, ni ḓo awedzwa)",
                     "Hwalani dzhogo yanga ni funziwe nga nṋe.",
                     "(Ni hwale dzhogo-vho, andi ni funze).",
-                    "Ndi vhulenda, Ndo vuda, Iḓani ni wane dzawelo.",
-                    "(Ndo vuda, ndi vhulenda, Ndo vuda, Ndi na vhulenda,",
+                    "Ndi vhulenda, Ndo vuḓa, Iḓani ni wane dzawelo.",
+                    "(Ndo vuḓa, ndi vhulenda, Ndo vuḓa, Ndi na vhulenda,",
                     "Iḓani ni wane dzawelo)."
                 ]
             },
@@ -16792,8 +16792,8 @@
                     "(Iḓani nangwe no neta, ni ḓo awedzwa)",
                     "Hwalani dzhogo yanga ni funziwe nga nṋe.",
                     "(Ni hwale dzhogo-vho, andi ni funze).",
-                    "Ndi vhulenda, Ndo vuda, Iḓani ni wane dzawelo.",
-                    "(Ndo vuda, ndi vhulenda, Ndo vuda, Ndi na vhulenda,",
+                    "Ndi vhulenda, Ndo vuḓa, Iḓani ni wane dzawelo.",
+                    "(Ndo vuḓa, ndi vhulenda, Ndo vuḓa, Ndi na vhulenda,",
                     "Iḓani ni wane dzawelo)."
                 ]
             },
@@ -16814,8 +16814,8 @@
                     "(Iḓani nangwe no neta, ni ḓo awedzwa)",
                     "Hwalani dzhogo yanga ni funziwe nga nṋe.",
                     "(Ni hwale dzhogo-vho, andi ni funze).",
-                    "Ndi vhulenda, Ndo vuda, Iḓani ni wane dzawelo.",
-                    "(Ndo vuda, ndi vhulenda, Ndo vuda, Ndi na vhulenda,",
+                    "Ndi vhulenda, Ndo vuḓa, Iḓani ni wane dzawelo.",
+                    "(Ndo vuḓa, ndi vhulenda, Ndo vuḓa, Ndi na vhulenda,",
                     "Iḓani ni wane dzawelo)."
                 ]
             },
@@ -16836,8 +16836,8 @@
                     "(Iḓani nangwe no neta, ni ḓo awedzwa)",
                     "Hwalani dzhogo yanga ni funziwe nga nṋe.",
                     "(Ni hwale dzhogo-vho, andi ni funze).",
-                    "Ndi vhulenda, Ndo vuda, Iḓani ni wane dzawelo.",
-                    "(Ndo vuda, ndi vhulenda, Ndo vuda, Ndi na vhulenda,",
+                    "Ndi vhulenda, Ndo vuḓa, Iḓani ni wane dzawelo.",
+                    "(Ndo vuḓa, ndi vhulenda, Ndo vuḓa, Ndi na vhulenda,",
                     "Iḓani ni wane dzawelo)."
                 ]
             }
@@ -16847,7 +16847,7 @@
     {
         "index": "280",
         "number": 280,
-        "title": "Dzinyimbo Dzi ḓifhaho",
+        "title": "Dzinyimbo Dzi Ḓifhaho",
         "lyrics": [
             {
                 "type": "verse",
@@ -16915,7 +16915,7 @@
     {
         "index": "281",
         "number": 281,
-        "title": "ṋaledzi Yo Nakaho",
+        "title": "Ṋaledzi Yo Nakaho",
         "lyrics": [
             {
                 "type": "verse",
@@ -17033,7 +17033,7 @@
     {
         "index": "283",
         "number": 283,
-        "title": "muṅwe U ḓo Dzhena Nga Khoro",
+        "title": "Muṅwe U Ḓo Dzhena Nga Khoro",
         "lyrics": [
             {
                 "type": "verse",
@@ -17081,7 +17081,7 @@
     {
         "index": "284",
         "number": 284,
-        "title": "Musi maḓuvha A Tshi Fhira",
+        "title": "Musi Maḓuvha A Tshi Fhira",
         "lyrics": [
             {
                 "type": "verse",
@@ -17284,7 +17284,7 @@
     {
         "index": "288",
         "number": 288,
-        "title": "Vho ḓisa Mpho Ha Yesu.",
+        "title": "Vho Ḓisa Mpho Ha Yesu.",
         "lyrics": [
             {
                 "type": "verse",
@@ -17734,7 +17734,7 @@
     {
         "index": "295",
         "number": 295,
-        "title": "ṱavha Mukosi Mmbi I Tsini",
+        "title": "Ṱavha Mukosi Mmbi I Tsini",
         "lyrics": [
             {
                 "type": "verse",
@@ -17950,7 +17950,7 @@
                     "Lwo lapfa lwa ya ṱaḓulu, Lwo tsa lwa fhira lwanzhe,",
                     "Lufuno lwaU lwo kunda; nṋe a thi na tshithu.",
                     "nṋe a thi na tshithu, nṋe a thi na tshithu.",
-                    "Lufuno lwaU lwa hula; Lwanga ndi lu tukusa."
+                    "Lufuno lwaU lwa hula; Lwanga ndi lu ṱukusa."
                 ]
             }
         ],
@@ -18121,7 +18121,7 @@
     {
         "index": "301",
         "number": 301,
-        "title": "Hu Si Kale Murena U ḓo Vhuya",
+        "title": "Hu Si Kale Murena U Ḓo Vhuya",
         "lyrics": [
             {
                 "type": "verse",
@@ -18389,7 +18389,7 @@
     {
         "index": "305",
         "number": 305,
-        "title": "ḓuvha ḽiṅwe",
+        "title": "Ḓuvha Ḽiṅwe",
         "lyrics": [
             {
                 "type": "refrain",
