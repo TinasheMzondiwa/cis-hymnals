@@ -5992,7 +5992,14 @@
       {
         "type": "refrain",
         "lines": [
-          "t2.",
+          "ũka rĩu, ũka rĩu, Thabatũ ndathime,",
+          "Kuhĩrĩria, kuhĩrĩria, Thabatũ njega."
+        ]
+      },
+      {
+        "type": "verse",
+        "index": 2,
+        "lines": [
           "ũtue nĩ Mũtheru, ũmũhoe, Rĩu,",
           "ũrĩa werire arutwo, Niĩ nĩ niĩ njĩra,",
           "Na tũngĩrũmĩrĩra, Mũhonokia gũkũ,",
@@ -6000,8 +6007,15 @@
         ]
       },
       {
+        "type": "refrain",
+        "lines": [
+          "ũka rĩu, ũka rĩu, Thabatũ ndathime,",
+          "Kuhĩrĩria, kuhĩrĩria, Thabatũ njega."
+        ]
+      },
+      {
         "type": "verse",
-        "index": 2,
+        "index": 3,
         "lines": [
           "Mũthenya mũtheru, Tũũhũthĩre wothe",
           "Tũkĩinagĩra Jesũ, Mũrata wa andũ othe,",
@@ -6012,15 +6026,12 @@
       {
         "type": "refrain",
         "lines": [
-          "t2.",
-          "ũtue nĩ Mũtheru, ũmũhoe, Rĩu,",
-          "ũrĩa werire arutwo, Niĩ nĩ niĩ njĩra,",
-          "Na tũngĩrũmĩrĩra, Mũhonokia gũkũ,",
-          "Nĩtũkaheo muoyo, Wa tene na tene."
+          "ũka rĩu, ũka rĩu, Thabatũ ndathime,",
+          "Kuhĩrĩria, kuhĩrĩria, Thabatũ njega."
         ]
       }
     ],
-    "revision": 1
+    "revision": 2
   },
   {
     "index": "115",
