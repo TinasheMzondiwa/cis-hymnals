@@ -12329,39 +12329,39 @@
     {
         "index": "189",
         "number": 189,
-        "title": "Hapana Musha",
+        "title": "Hapana Musha Panyika",
         "lyrics": [
             {
                 "type": "verse",
                 "index": 1,
                 "lines": [
-                    "Hatina musha panyika",
-                    "Hatifari kuva pano",
-                    "Zvinofadza mweya yedu",
-                    "Kutswaka musha unowuya",
-                    "Kutswaka musha unowuya"
+                    "Hatina musha panyika,",
+                    "Hatifari kuva pano;",
+                    "Zvinofadza mweya yedu,",
+                    "Kutsvaka musha ’nouya,",
+                    "Kutsvaka musha ’nouya."
                 ]
             },
             {
                 "type": "verse",
                 "index": 2,
                 "lines": [
-                    "Hatina musha panyika",
-                    "Tinoda musha \\‘rikure",
-                    "Zita rawo Izioni",
-                    "Unopenya nguva dzose",
-                    "Unopenya nguva dzose"
+                    "Hatina musha panyika,",
+                    "Tinoda musha ’rikure;",
+                    "Zita rawo iZion,",
+                    "Unopenya nguva dzese,",
+                    "Unopenya nguva dzese."
                 ]
             },
             {
                 "type": "verse",
                 "index": 3,
                 "lines": [
-                    "Musha une runyararo",
-                    "Vafambi vachazorora",
-                    "Da ndine mapapiro",
-                    "Ndayiuya ndizorore",
-                    "Ndayiuya ndizorore"
+                    "Musha unerunyararo;",
+                    "Vafambi ’vachazorora,",
+                    "Dai ndine mapapiro;",
+                    "Ndayiuya ndizorore,",
+                    "Ndayiuya ndizorore."
                 ]
             },
             {
@@ -12369,14 +12369,14 @@
                 "index": 4,
                 "lines": [
                     "Mweya wangu chinyarara!",
-                    "Mwari anoziva nguva",
-                    "Ndichaita kuda kwake",
-                    "Iye ondipa zororo",
-                    "Iye ondipa zororo"
+                    "Mwari anoziva nguva;",
+                    "Ndichaita kuda kwake;",
+                    "Iye ondipa zororo.",
+                    "Iye ondipa zororo."
                 ]
             }
         ],
-        "revision": 1
+        "revision": 2
     },
     {
         "index": "190",
